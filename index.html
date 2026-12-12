@@ -1,1 +1,484 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Universal Journal of Rehabilitation and Clinical Sciences - An independent academic journal project.">
+<title>UJRCS | Universal Journal of Rehabilitation and Clinical Sciences</title>
+
+<style>
+:root {
+  --navy: #102A56;
+  --blue: #244A7C;
+  --light: #F4F6FA;
+  --white: #FFFFFF;
+  --text: #273449;
+  --muted: #66758A;
+  --border: #DFE5ED;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--white);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.topbar {
+  background: #091C39;
+  color: white;
+  padding: 8px 6%;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+header {
+  background: white;
+  padding: 22px 6%;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  width: 65px;
+  height: 65px;
+  background: var(--navy);
+  color: white;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.brand h1 {
+  color: var(--navy);
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.brand p {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
+
+nav {
+  background: var(--navy);
+  padding: 0 6%;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  padding: 15px 16px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  background: var(--blue);
+}
+
+.hero {
+  background: linear-gradient(120deg, #102A56, #244A7C);
+  color: white;
+  padding: 75px 8%;
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.hero .tag {
+  display: inline-block;
+  border: 1px solid #A9C3E8;
+  padding: 5px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.hero h2 {
+  font-size: clamp(30px, 5vw, 45px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 720px;
+  color: #E2EAF5;
+  font-size: 17px;
+  margin-bottom: 27px;
+}
+
+.button {
+  display: inline-block;
+  background: white;
+  color: var(--navy);
+  padding: 12px 22px;
+  border-radius: 4px;
+  font-weight: bold;
+  margin: 5px 8px 5px 0;
+}
+
+.button.outline {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+.notice {
+  background: #FFF7E5;
+  border-left: 4px solid #C18A28;
+  padding: 16px 20px;
+  margin: 30px auto;
+  max-width: 1120px;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 1120px;
+  margin: auto;
+  padding: 55px 22px;
+}
+
+.section-title {
+  color: var(--navy);
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.section-intro {
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 23px;
+  background: white;
+}
+
+.card h3 {
+  color: var(--navy);
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.card .number {
+  color: var(--blue);
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.alt {
+  background: var(--light);
+}
+
+.link {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--blue);
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.policy-list {
+  padding-left: 20px;
+}
+
+.policy-list li {
+  margin-bottom: 10px;
+}
+
+footer {
+  background: #091C39;
+  color: white;
+  padding: 45px 7% 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1120px;
+  margin: auto;
+}
+
+footer h3 {
+  margin-bottom: 14px;
+}
+
+footer p, footer a {
+  color: #D5DFEC;
+  font-size: 14px;
+}
+
+footer a {
+  display: block;
+  margin: 7px 0;
+}
+
+.copyright {
+  border-top: 1px solid #38506F;
+  margin-top: 30px;
+  padding-top: 18px;
+  text-align: center;
+  color: #C1CDDC;
+  font-size: 12px;
+}
+
+@media(max-width:600px) {
+  header { padding: 17px 5%; }
+  .logo { width: 52px; height: 52px; font-size: 18px; }
+  .brand h1 { font-size: 16px; }
+  nav { padding: 0 3%; }
+  nav a { padding: 11px 9px; font-size: 12px; }
+  .hero { padding: 55px 7%; }
+  .container { padding: 40px 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <span>Independent Academic Journal Project</span>
+  <span>India | Open Access Vision</span>
+</div>
+
+<header>
+  <div class="logo">UJRCS</div>
+  <div class="brand">
+    <h1>Universal Journal of Rehabilitation and Clinical Sciences</h1>
+    <p>RESEARCH • REHABILITATION • CLINICAL SCIENCES</p>
+  </div>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#scope">Aims & Scope</a>
+  <a href="#editorial">Editorial Board</a>
+  <a href="#policies">Policies</a>
+  <a href="#authors">For Authors</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">PROPOSED OPEN ACCESS JOURNAL</span>
+    <h2>Advancing Research in Rehabilitation and Clinical Sciences</h2>
+    <p>
+      A proposed independent scholarly publishing initiative
+      dedicated to research, education and knowledge sharing
+      across rehabilitation and clinical sciences.
+    </p>
+    <a href="#about" class="button">Explore the Journal</a>
+    <a href="#scope" class="button outline">Our Scope</a>
+  </div>
+</section>
+
+<div class="notice">
+  <strong>Journal development notice:</strong>
+  UJRCS is currently under development. Editorial appointments,
+  peer-review procedures, ISSN registration and publication
+  arrangements are not yet finalized. Manuscript submissions
+  are not currently open.
+</div>
+
+<section class="container" id="about">
+  <h2 class="section-title">About the Journal</h2>
+  <p class="section-intro">
+    Building a platform for responsible academic communication.
+  </p>
+  <p>
+    The Universal Journal of Rehabilitation and Clinical Sciences
+    (UJRCS) is a proposed academic journal initiative intended to
+    support the dissemination of scholarly research in
+    physiotherapy, rehabilitation and related clinical disciplines.
+  </p>
+  <br>
+  <p>
+    The journal aims to encourage scientific communication,
+    evidence-based clinical practice, interdisciplinary research
+    and academic collaboration.
+  </p>
+</section>
+
+<section class="container alt" id="scope">
+  <h2 class="section-title">Aims and Scope</h2>
+  <p class="section-intro">
+    Proposed areas of academic interest.
+  </p>
+  <div class="grid">
+    <div class="card">
+      <h3>Physiotherapy</h3>
+      <p>Musculoskeletal, neurological, cardiopulmonary and sports physiotherapy.</p>
+    </div>
+    <div class="card">
+      <h3>Rehabilitation Sciences</h3>
+      <p>Physical rehabilitation, functional recovery and disability studies.</p>
+    </div>
+    <div class="card">
+      <h3>Clinical Research</h3>
+      <p>Clinical trials, observational studies and evidence-based practice.</p>
+    </div>
+    <div class="card">
+      <h3>Allied Health Sciences</h3>
+      <p>Interdisciplinary healthcare research and professional education.</p>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="editorial">
+  <h2 class="section-title">Editorial Board</h2>
+  <p class="section-intro">
+    Editorial appointments will be announced after confirmation
+    of qualified independent academic members.
+  </p>
+  <div class="card">
+    <h3>Editorial Board – Under Formation</h3>
+    <p>
+      UJRCS is currently developing its editorial governance.
+      Confirmed editor names, affiliations and qualifications
+      will be published here only after their consent and appointment.
+    </p>
+  </div>
+</section>
+
+<section class="container alt" id="policies">
+  <h2 class="section-title">Publication Policies</h2>
+  <p class="section-intro">
+    The following policies are being developed before journal launch.
+  </p>
+  <div class="grid">
+    <div class="card">
+      <h3>Publication Ethics</h3>
+      <p>Research integrity, authorship, conflicts of interest and ethical compliance.</p>
+    </div>
+    <div class="card">
+      <h3>Peer Review</h3>
+      <p>An independent and transparent peer-review framework is planned.</p>
+    </div>
+    <div class="card">
+      <h3>Open Access</h3>
+      <p>The journal intends to make published research openly accessible.</p>
+    </div>
+    <div class="card">
+      <h3>Corrections and Retractions</h3>
+      <p>Procedures for correcting the scholarly record will be established.</p>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="authors">
+  <h2 class="section-title">Information for Authors</h2>
+  <p class="section-intro">
+    Author resources will be published before the journal begins accepting manuscripts.
+  </p>
+  <div class="card">
+    <h3>Manuscript Preparation</h3>
+    <p>
+      Detailed author guidelines, reference style, submission
+      procedures, copyright terms and publication charge policies
+      are currently under preparation.
+    </p>
+    <p><strong>Submissions:</strong> Not yet open.</p>
+  </div>
+</section>
+
+<section class="container alt">
+  <h2 class="section-title">Current Issue and Archives</h2>
+  <p class="section-intro">
+    No issues have been published yet.
+  </p>
+  <div class="card">
+    <h3>Publication archive under development</h3>
+    <p>
+      Current and previous issues will be displayed here
+      after the journal officially begins publication.
+    </p>
+  </div>
+</section>
+
+<section class="container" id="contact">
+  <h2 class="section-title">Contact the Journal</h2>
+  <p class="section-intro">
+    For enquiries regarding the journal development project.
+  </p>
+  <div class="card">
+    <h3>Universal Publications</h3>
+    <p>Proposed publishing imprint</p>
+    <p>Founder: Nantha Kumar, BPT</p>
+    <p>Country: India</p>
+    <p>Email: Official journal email to be announced.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h3>UJRCS</h3>
+      <p>Universal Journal of Rehabilitation and Clinical Sciences</p>
+      <p>Research • Rehabilitation • Clinical Sciences</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#about">About the Journal</a>
+      <a href="#scope">Aims and Scope</a>
+      <a href="#editorial">Editorial Board</a>
+      <a href="#policies">Publication Policies</a>
+    </div>
+    <div>
+      <h3>Publishing Information</h3>
+      <p>Proposed imprint: Universal Publications</p>
+      <p>Journal status: Under development</p>
+      <p>ISSN: Not yet assigned</p>
+    </div>
+  </div>
+  <div class="copyright">
+    © 2026 Universal Journal of Rehabilitation and Clinical Sciences.
+    Website project under development.
+  </div>
+</footer>
+
+</body>
+</html>
