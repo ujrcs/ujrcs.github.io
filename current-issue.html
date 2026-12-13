@@ -5,26 +5,132 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Current Issue | UJRCS</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;color:#273449;line-height:1.7}
-header{background:#102A56;color:white;padding:28px 7%}
-nav{background:#091C39;padding:15px 7%;display:flex;gap:18px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
-.hero{background:#F4F6FA;padding:42px 7%}
-.hero h2{color:#102A56;font-size:30px;margin:0}
-main{max-width:1050px;margin:auto;padding:35px 22px}
-h2,h3{color:#102A56}
-.card{border:1px solid #DFE5ED;border-radius:7px;padding:25px;margin:20px 0}
-.notice{background:#FFF7E5;border-left:4px solid #C18A28;padding:15px;margin:20px 0}
-footer{background:#091C39;color:white;text-align:center;padding:25px}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ color:#273449;
+ line-height:1.7;
+ background:#fff;
+}
+header{
+ background:#102A56;
+ color:white;
+ padding:28px 7%;
+ border-bottom:4px solid #C83B45;
+}
+header h1{margin:0;font-size:30px;letter-spacing:2px}
+header p{margin:5px 0 0;color:#e5eaf3}
+nav{
+ background:#091C39;
+ padding:14px 7%;
+ display:flex;
+ gap:18px;
+ flex-wrap:wrap;
+}
+nav a{
+ color:white;
+ text-decoration:none;
+ font-size:14px;
+}
+nav a:hover{color:#F2A0A5}
+.hero{
+ background:#F4F6FA;
+ padding:48px 7%;
+ border-bottom:1px solid #DFE5ED;
+}
+.hero h2{
+ color:#102A56;
+ font-size:32px;
+ margin:0;
+}
+.hero p{margin:8px 0 0;color:#64748b}
+main{
+ max-width:1100px;
+ margin:auto;
+ padding:38px 22px 55px;
+}
+.section-title{
+ color:#102A56;
+ border-bottom:2px solid #C83B45;
+ padding-bottom:9px;
+ margin-bottom:20px;
+}
+.notice{
+ background:#FFF7E5;
+ border-left:5px solid #C18A28;
+ padding:20px;
+ margin-bottom:28px;
+ border-radius:5px;
+}
+.notice strong{color:#795313}
+.card{
+ border:1px solid #DFE5ED;
+ border-radius:8px;
+ padding:25px;
+ margin:22px 0;
+ background:white;
+ box-shadow:0 3px 12px rgba(16,42,86,.04);
+}
+.card h2{
+ color:#102A56;
+ margin-top:0;
+}
+.details{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:14px;
+}
+.detail{
+ background:#F4F6FA;
+ padding:15px;
+ border-radius:6px;
+}
+.detail strong{
+ display:block;
+ color:#102A56;
+ margin-bottom:4px;
+}
+.status{
+ display:inline-block;
+ background:#FCEBED;
+ color:#A52C36;
+ padding:5px 12px;
+ border-radius:20px;
+ font-size:13px;
+ font-weight:bold;
+}
+.empty{
+ text-align:center;
+ padding:30px 15px;
+ background:#F8FAFC;
+ border-radius:7px;
+}
+.empty h3{color:#102A56}
+footer{
+ background:#091C39;
+ color:white;
+ text-align:center;
+ padding:25px 15px;
+}
+footer p{margin:5px}
+@media(max-width:600px){
+ .hero h2{font-size:26px}
+ header h1{font-size:25px}
+ .card{padding:19px}
+}
 </style>
 </head>
+
 <body>
+
 <header>
 <h1>UJRCS</h1>
 <p>Universal Journal of Rehabilitation and Clinical Sciences</p>
 </header>
+
 <nav>
 <a href="index.html">Home</a>
 <a href="about.html">About</a>
@@ -35,40 +141,83 @@ footer{background:#091C39;color:white;text-align:center;padding:25px}
 <a href="archives.html">Archives</a>
 <a href="contact.html">Contact</a>
 </nav>
+
 <section class="hero">
 <h2>Current Issue</h2>
-<p>Recently published research and scholarly articles</p>
+<p>Explore the latest research and scholarly contributions in rehabilitation and clinical sciences.</p>
 </section>
+
 <main>
+
 <div class="notice">
-<strong>First issue forthcoming.</strong>
-UJRCS is currently under development and has not yet published its first issue.
+<strong>First Issue Forthcoming</strong>
+<p>UJRCS is currently under development. The journal has not yet published its first issue. Publication information will be announced when available.</p>
 </div>
 
 <section class="card">
-<h2>Latest Issue</h2>
-<p><strong>Journal:</strong> Universal Journal of Rehabilitation and Clinical Sciences</p>
-<p><strong>Volume:</strong> Not yet assigned</p>
-<p><strong>Issue:</strong> Not yet assigned</p>
-<p><strong>Publication date:</strong> To be announced</p>
-<p><strong>ISSN:</strong> Not yet assigned</p>
+<h2 class="section-title">Latest Issue</h2>
+
+<p><span class="status">Not yet published</span></p>
+
+<div class="details">
+<div class="detail">
+<strong>Journal</strong>
+Universal Journal of Rehabilitation and Clinical Sciences
+</div>
+
+<div class="detail">
+<strong>Volume</strong>
+Not yet assigned
+</div>
+
+<div class="detail">
+<strong>Issue</strong>
+Not yet assigned
+</div>
+
+<div class="detail">
+<strong>Publication Date</strong>
+To be announced
+</div>
+
+<div class="detail">
+<strong>ISSN</strong>
+Not yet assigned
+</div>
+
+<div class="detail">
+<strong>Publication Status</strong>
+Under development
+</div>
+</div>
 </section>
 
 <section class="card">
-<h2>Research Articles</h2>
-<p>No articles have been published yet.</p>
-<p>Article titles, abstracts, author details and full-text links will appear here after publication.</p>
+<h2 class="section-title">Research Articles</h2>
+
+<div class="empty">
+<h3>No articles published yet</h3>
+<p>Research articles, abstracts, author information and full-text links will be displayed here after the journal begins publication.</p>
+</div>
 </section>
 
 <section class="card">
-<h2>Open Access</h2>
-<p>The journal intends to provide open access to published research. Final licensing and reuse terms will be announced before publication.</p>
+<h2 class="section-title">Open Access</h2>
+<p>UJRCS intends to make published scholarly research openly accessible to readers. Final open-access arrangements, licensing conditions and reuse terms will be announced before publication.</p>
 </section>
+
+<section class="card">
+<h2 class="section-title">Publication Updates</h2>
+<p>Information about the first issue, publication schedule and article availability will be announced through the journal website.</p>
+<p>For general enquiries, please visit the <a href="contact.html">Contact page</a>.</p>
+</section>
+
 </main>
+
 <footer>
-<p>Universal Journal of Rehabilitation and Clinical Sciences</p>
-<p>© 2026 UJRCS | Under development</p>
+<p><strong>Universal Journal of Rehabilitation and Clinical Sciences</strong></p>
+<p>UJRCS | © 2026 | Under Development</p>
 </footer>
+
 </body>
 </html>
-
