@@ -1,295 +1,326 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
- 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>UJRCS | Universal Journal of Rehabilitation and Clinical Sciences</title>
+
 <link rel="canonical" href="https://ujrcs.github.io/">
- 
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="UJRCS | Rehabilitation and Clinical Sciences">
-<meta name="twitter:description" content="An academic journal project focused on physiotherapy, rehabilitation and clinical sciences.">
- 
+
+<meta name="description" content="Universal Journal of Rehabilitation and Clinical Sciences (UJRCS), an academic journal project focused on physiotherapy, rehabilitation and clinical sciences.">
+
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#102A56">
+
 <meta property="og:type" content="website">
 <meta property="og:title" content="Universal Journal of Rehabilitation and Clinical Sciences">
-<meta property="og:description" content="An academic journal project focused on physiotherapy, rehabilitation and clinical sciences.">
+<meta property="og:description" content="Research, rehabilitation and clinical sciences.">
 <meta property="og:url" content="https://ujrcs.github.io/">
 <meta property="og:site_name" content="UJRCS">
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<meta name="description" content="Universal Journal of Rehabilitation and Clinical Sciences (UJRCS) is an independent academic journal project focused on physiotherapy, rehabilitation, and clinical sciences.">
-
-
-<title>UJRCS | Rehabilitation and Clinical Sciences</title>
-  
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="UJRCS | Rehabilitation and Clinical Sciences">
+<meta name="twitter:description" content="An academic journal project focused on physiotherapy, rehabilitation and clinical sciences.">
 
 <style>
-:root {
-  --navy: #102A56;
-  --blue: #244A7C;
-  --light: #F4F6FA;
-  --white: #FFFFFF;
-  --text: #273449;
-  --muted: #66758A;
-  --border: #DFE5ED;
+:root{
+--navy:#102A56;
+--blue:#244A7C;
+--red:#C83B45;
+--light:#F4F6FA;
+--white:#FFFFFF;
+--text:#273449;
+--muted:#66758A;
+--border:#DFE5ED;
 }
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:white;
+color:var(--text);
+line-height:1.7;
 }
 
-html { scroll-behavior: smooth; }
+a{text-decoration:none;color:inherit}
 
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--white);
-  color: var(--text);
-  line-height: 1.7;
+.topbar{
+background:#091C39;
+color:white;
+padding:8px 6%;
+font-size:13px;
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:8px;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+header{
+background:white;
+padding:20px 6%;
+display:flex;
+align-items:center;
+gap:22px;
+border-bottom:3px solid var(--red);
 }
 
-.topbar {
-  background: #091C39;
-  color: white;
-  padding: 8px 6%;
-  font-size: 13px;
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 8px;
+.logo-container img{
+width:100px;
+height:auto;
+display:block;
 }
 
-header {
-  background: white;
-  padding: 22px 6%;
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  border-bottom: 1px solid var(--border);
+.brand h1{
+color:var(--navy);
+font-size:23px;
+line-height:1.35;
 }
 
-.logo {
-  width: 65px;
-  height: 65px;
-  background: var(--navy);
-  color: white;
-  border-radius: 8px;
-  display: grid;
-  place-items: center;
-  font-size: 22px;
-  font-weight: bold;
-  flex-shrink: 0;
+.brand p{
+color:var(--muted);
+font-size:12px;
+letter-spacing:1px;
+margin-top:5px;
 }
 
-.brand h1 {
-  color: var(--navy);
-  font-size: 22px;
-  line-height: 1.3;
+nav{
+background:var(--navy);
+padding:0 5%;
+display:flex;
+flex-wrap:wrap;
+align-items:center;
 }
 
-.brand p {
-  color: var(--muted);
-  font-size: 12px;
-  letter-spacing: 1px;
-  margin-top: 5px;
+nav a{
+color:white;
+padding:13px 12px;
+font-size:13px;
+transition:.2s;
 }
 
-nav {
-  background: var(--navy);
-  padding: 0 6%;
-  display: flex;
-  flex-wrap: wrap;
+nav a:hover{
+background:var(--blue);
+color:#F2A0A5;
 }
 
-nav a {
-  color: white;
-  padding: 15px 16px;
-  font-size: 14px;
+.hero{
+background:linear-gradient(120deg,#102A56,#244A7C);
+color:white;
+padding:80px 8%;
+border-bottom:5px solid var(--red);
 }
 
-nav a:hover {
-  background: var(--blue);
+.hero-content{max-width:900px}
+
+.hero .tag{
+display:inline-block;
+border:1px solid #A9C3E8;
+padding:6px 13px;
+border-radius:4px;
+font-size:12px;
+margin-bottom:20px;
+letter-spacing:1px;
 }
 
-.hero {
-  background: linear-gradient(120deg, #102A56, #244A7C);
-  color: white;
-  padding: 75px 8%;
+.hero h2{
+font-size:clamp(30px,5vw,46px);
+line-height:1.2;
+margin-bottom:20px;
 }
 
-.hero-content {
-  max-width: 850px;
+.hero p{
+max-width:750px;
+color:#E2EAF5;
+font-size:17px;
+margin-bottom:28px;
 }
 
-.hero .tag {
-  display: inline-block;
-  border: 1px solid #A9C3E8;
-  padding: 5px 12px;
-  border-radius: 4px;
-  font-size: 12px;
-  margin-bottom: 20px;
-  letter-spacing: 1px;
+.button{
+display:inline-block;
+background:white;
+color:var(--navy);
+padding:12px 22px;
+border-radius:4px;
+font-weight:bold;
+margin:5px 8px 5px 0;
 }
 
-.hero h2 {
-  font-size: clamp(30px, 5vw, 45px);
-  line-height: 1.2;
-  margin-bottom: 20px;
+.button:hover{background:#e8edf5}
+
+.button.outline{
+background:transparent;
+color:white;
+border:1px solid white;
 }
 
-.hero p {
-  max-width: 720px;
-  color: #E2EAF5;
-  font-size: 17px;
-  margin-bottom: 27px;
+.button.outline:hover{background:#244A7C}
+
+.notice{
+background:#FFF7E5;
+border-left:5px solid #C18A28;
+padding:18px 22px;
+margin:30px auto;
+max-width:1120px;
+font-size:14px;
 }
 
-.button {
-  display: inline-block;
-  background: white;
-  color: var(--navy);
-  padding: 12px 22px;
-  border-radius: 4px;
-  font-weight: bold;
-  margin: 5px 8px 5px 0;
+.container{
+max-width:1120px;
+margin:auto;
+padding:55px 22px;
 }
 
-.button.outline {
-  background: transparent;
-  color: white;
-  border: 1px solid white;
+.section-title{
+color:var(--navy);
+font-size:28px;
+margin-bottom:10px;
 }
 
-.notice {
-  background: #FFF7E5;
-  border-left: 4px solid #C18A28;
-  padding: 16px 20px;
-  margin: 30px auto;
-  max-width: 1120px;
-  font-size: 14px;
+.section-title:after{
+content:"";
+display:block;
+width:65px;
+height:3px;
+background:var(--red);
+margin-top:10px;
 }
 
-.container {
-  max-width: 1120px;
-  margin: auto;
-  padding: 55px 22px;
+.section-intro{
+color:var(--muted);
+margin-bottom:28px;
 }
 
-.section-title {
-  color: var(--navy);
-  font-size: 27px;
-  margin-bottom: 10px;
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:20px;
 }
 
-.section-intro {
-  color: var(--muted);
-  margin-bottom: 28px;
+.card{
+border:1px solid var(--border);
+border-radius:8px;
+padding:24px;
+background:white;
+transition:.2s;
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 20px;
+.card:hover{
+border-color:#A9BBD2;
+box-shadow:0 5px 18px rgba(16,42,86,.07);
 }
 
-.card {
-  border: 1px solid var(--border);
-  border-radius: 7px;
-  padding: 23px;
-  background: white;
+.card h3{
+color:var(--navy);
+font-size:18px;
+margin-bottom:10px;
 }
 
-.card h3 {
-  color: var(--navy);
-  font-size: 18px;
-  margin-bottom: 10px;
+.card p{
+color:var(--muted);
+font-size:14px;
 }
 
-.card p {
-  color: var(--muted);
-  font-size: 14px;
+.card .link{
+display:inline-block;
+margin-top:15px;
+color:var(--blue);
+font-weight:bold;
+font-size:14px;
 }
 
-.card .number {
-  color: var(--blue);
-  font-size: 28px;
-  font-weight: bold;
-  margin-bottom: 8px;
+.card .link:hover{color:var(--red)}
+
+.alt{background:var(--light)}
+
+.status{
+display:inline-block;
+background:#FCEBED;
+color:#A52C36;
+padding:5px 12px;
+border-radius:20px;
+font-size:12px;
+font-weight:bold;
+margin-bottom:15px;
 }
 
-.alt {
-  background: var(--light);
+.announcement{
+background:white;
+padding:22px;
+border:1px solid var(--border);
+border-left:5px solid var(--red);
+border-radius:6px;
+margin:18px 0;
 }
 
-.link {
-  display: inline-block;
-  margin-top: 14px;
-  color: var(--blue);
-  font-weight: bold;
-  font-size: 14px;
+.announcement h3{
+color:var(--navy);
+margin-bottom:8px;
 }
 
-.policy-list {
-  padding-left: 20px;
+.announcement p{
+color:var(--muted);
+font-size:14px;
 }
 
-.policy-list li {
-  margin-bottom: 10px;
+.policy-list{padding-left:20px}
+.policy-list li{margin-bottom:10px}
+
+footer{
+background:#091C39;
+color:white;
+padding:45px 7% 20px;
+border-top:4px solid var(--red);
 }
 
-footer {
-  background: #091C39;
-  color: white;
-  padding: 45px 7% 20px;
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+max-width:1120px;
+margin:auto;
 }
 
-.footer-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 30px;
-  max-width: 1120px;
-  margin: auto;
+footer h3{
+margin-bottom:14px;
+color:white;
 }
 
-footer h3 {
-  margin-bottom: 14px;
+footer p,footer a{
+color:#D5DFEC;
+font-size:14px;
 }
 
-footer p, footer a {
-  color: #D5DFEC;
-  font-size: 14px;
+footer a{
+display:block;
+margin:7px 0;
 }
 
-footer a {
-  display: block;
-  margin: 7px 0;
+footer a:hover{color:#F2A0A5}
+
+.copyright{
+border-top:1px solid #38506F;
+margin-top:30px;
+padding-top:18px;
+text-align:center;
+color:#C1CDDC;
+font-size:12px;
 }
 
-.copyright {
-  border-top: 1px solid #38506F;
-  margin-top: 30px;
-  padding-top: 18px;
-  text-align: center;
-  color: #C1CDDC;
-  font-size: 12px;
-}
-
-@media(max-width:600px) {
-  header { padding: 17px 5%; }
-  .logo { width: 52px; height: 52px; font-size: 18px; }
-  .brand h1 { font-size: 16px; }
-  nav { padding: 0 3%; }
-  nav a { padding: 11px 9px; font-size: 12px; }
-  .hero { padding: 55px 7%; }
-  .container { padding: 40px 18px; }
+@media(max-width:600px){
+header{padding:16px 5%;gap:13px}
+.logo-container img{width:72px}
+.brand h1{font-size:16px}
+.brand p{font-size:10px}
+nav{padding:0 3%}
+nav a{padding:10px 8px;font-size:12px}
+.hero{padding:55px 7%}
+.container{padding:40px 18px}
+.notice{margin:20px 15px}
 }
 </style>
 </head>
@@ -297,235 +328,325 @@ footer a {
 <body>
 
 <div class="topbar">
-  <span>Independent Academic Journal Project</span>
-  <span>India | Open Access Vision</span>
+<span>Independent Academic Journal Project</span>
+<span>India | Open Access Vision</span>
 </div>
 
 <header>
-  <div class="logo-container">
-  <img src="UJRCS_Logo.png" alt="UJRCS Journal Logo" style="width:120px; height:auto;">
+<div class="logo-container">
+<img src="UJRCS_Logo.png" alt="UJRCS Journal Logo">
 </div>
-  <div class="brand">
-    <h1>Universal Journal of Rehabilitation and Clinical Sciences</h1>
-    <p>RESEARCH • REHABILITATION • CLINICAL SCIENCES</p>
-  </div>
+
+<div class="brand">
+<h1>Universal Journal of Rehabilitation and Clinical Sciences</h1>
+<p>RESEARCH • REHABILITATION • CLINICAL SCIENCES</p>
+</div>
 </header>
 
- <nav>
-  
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="#scope">Aims & Scope</a>
+<a href="editorial-board.html">Editorial Board</a>
+<a href="policies.html">Policies</a>
+<a href="publication-ethics.html">Ethics</a>
+<a href="author-guidelines.html">For Authors</a>
 <a href="author-resources.html">Author Resources</a>
 <a href="submit-manuscript.html">Submit Manuscript</a>
-  <a href="index.html">Home</a>
-  <a href="about.html">About</a>
-  <a href="#scope">Aims & Scope</a>
-  <a href="editorial-board.html">Editorial Board</a>
-  <a href="policies.html">Policies</a>
-  <a href="publication-ethics.html">Ethics</a>
-  <a href="author-guidelines.html">For Authors</a>
-  <a href="current-issue.html">Current Issue</a>
-  <a href="archives.html">Archives</a>
-  <a href="contact.html">Contact</a>
-  
-<a href="reviewer-information.html">Reviewer Information</a>
-
-</nav> 
+<a href="reviewer-information.html">Reviewers</a>
+<a href="current-issue.html">Current Issue</a>
+<a href="archives.html">Archives</a>
+<a href="contact.html">Contact</a>
+</nav>
 
 <section class="hero" id="home">
-  <div class="hero-content">
-    <span class="tag">PROPOSED OPEN ACCESS JOURNAL</span>
-    <h2>Advancing Research in Rehabilitation and Clinical Sciences</h2>
-    <p>
-      A proposed independent scholarly publishing initiative
-      dedicated to research, education and knowledge sharing
-      across rehabilitation and clinical sciences.
-    </p>
-    <a href="#about" class="button">Explore the Journal</a>
-    <a href="#scope" class="button outline">Our Scope</a>
-  </div>
+<div class="hero-content">
+
+<span class="tag">PROPOSED OPEN ACCESS JOURNAL</span>
+
+<h2>Advancing Research in Rehabilitation and Clinical Sciences</h2>
+
+<p>
+A proposed independent scholarly publishing initiative
+dedicated to research, education and knowledge sharing
+across physiotherapy, rehabilitation and clinical sciences.
+</p>
+
+<a href="#about" class="button">Explore the Journal</a>
+<a href="#scope" class="button outline">Explore Our Scope</a>
+
+</div>
 </section>
 
 <div class="notice">
-  <strong>Journal development notice:</strong>
-  UJRCS is currently under development. Editorial appointments,
-  peer-review procedures, ISSN registration and publication
-  arrangements are not yet finalized. Manuscript submissions
-  are not currently open.
+<strong>Journal Development Notice:</strong>
+UJRCS is currently under development. Editorial appointments,
+peer-review procedures, ISSN registration and publication
+arrangements are not yet finalized. Manuscript submissions
+are not currently open.
 </div>
 
 <section class="container" id="about">
-  <h2 class="section-title">About the Journal</h2>
-  <p class="section-intro">
-    Building a platform for responsible academic communication.
-  </p>
-  <p>
-    The Universal Journal of Rehabilitation and Clinical Sciences
-    (UJRCS) is a proposed academic journal initiative intended to
-    support the dissemination of scholarly research in
-    physiotherapy, rehabilitation and related clinical disciplines.
-  </p>
-  <br>
-  <p>
-    The journal aims to encourage scientific communication,
-    evidence-based clinical practice, interdisciplinary research
-    and academic collaboration.
-  </p>
+<h2 class="section-title">About the Journal</h2>
+
+<p class="section-intro">
+Building a platform for responsible academic communication.
+</p>
+
+<p>
+The Universal Journal of Rehabilitation and Clinical Sciences
+(UJRCS) is a proposed academic journal initiative intended to
+support the dissemination of scholarly research in
+physiotherapy, rehabilitation and related clinical disciplines.
+</p>
+
+<br>
+
+<p>
+The journal aims to encourage scientific communication,
+evidence-based clinical practice, interdisciplinary research
+and academic collaboration.
+</p>
+
+<br>
+
+<a href="about.html" class="link">Read More About UJRCS →</a>
 </section>
 
 <section class="container alt" id="scope">
-  <h2 class="section-title">Aims and Scope</h2>
-  <p class="section-intro">
-    Proposed areas of academic interest.
-  </p>
-  <div class="grid">
-    <div class="card">
-      <h3>Physiotherapy</h3>
-      <p>Musculoskeletal, neurological, cardiopulmonary and sports physiotherapy.</p>
-    </div>
-    <div class="card">
-      <h3>Rehabilitation Sciences</h3>
-      <p>Physical rehabilitation, functional recovery and disability studies.</p>
-    </div>
-    <div class="card">
-      <h3>Clinical Research</h3>
-      <p>Clinical trials, observational studies and evidence-based practice.</p>
-    </div>
-    <div class="card">
-      <h3>Allied Health Sciences</h3>
-      <p>Interdisciplinary healthcare research and professional education.</p>
-    </div>
-  </div>
+<h2 class="section-title">Aims and Scope</h2>
+
+<p class="section-intro">
+Proposed areas of academic interest.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Physiotherapy</h3>
+<p>Musculoskeletal, neurological, cardiopulmonary and sports physiotherapy.</p>
+</div>
+
+<div class="card">
+<h3>Rehabilitation Sciences</h3>
+<p>Physical rehabilitation, functional recovery and disability studies.</p>
+</div>
+
+<div class="card">
+<h3>Clinical Research</h3>
+<p>Clinical trials, observational studies and evidence-based practice.</p>
+</div>
+
+<div class="card">
+<h3>Allied Health Sciences</h3>
+<p>Interdisciplinary healthcare research and professional education.</p>
+</div>
+
+</div>
 </section>
 
 <section class="container" id="editorial">
-  <h2 class="section-title">Editorial Board</h2>
-  <p class="section-intro">
-    Editorial appointments will be announced after confirmation
-    of qualified independent academic members.
-  </p>
-  <div class="card">
-    <h3>Editorial Board – Under Formation</h3>
-    <p>
-      UJRCS is currently developing its editorial governance.
-      Confirmed editor names, affiliations and qualifications
-      will be published here only after their consent and appointment.
-    </p>
-  </div>
+<h2 class="section-title">Editorial Board</h2>
+
+<p class="section-intro">
+Editorial appointments will be announced after confirmation
+of qualified independent academic members.
+</p>
+
+<div class="card">
+<span class="status">Under Formation</span>
+<h3>Editorial Board</h3>
+<p>
+UJRCS is currently developing its editorial governance.
+Confirmed editor names, affiliations and qualifications
+will be published only after their consent and appointment.
+</p>
+<a href="editorial-board.html" class="link">View Editorial Board Information →</a>
+</div>
 </section>
 
 <section class="container alt" id="policies">
-  <h2 class="section-title">Publication Policies</h2>
-  <p class="section-intro">
-    The following policies are being developed before journal launch.
-  </p>
-  <div class="grid">
-    <div class="card">
-      <h3>Publication Ethics</h3>
-      <p>Research integrity, authorship, conflicts of interest and ethical compliance.</p>
-    </div>
-    <div class="card">
-      <h3>Peer Review</h3>
-      <p>An independent and transparent peer-review framework is planned.</p>
-    </div>
-    <div class="card">
-      <h3>Open Access</h3>
-      <p>The journal intends to make published research openly accessible.</p>
-    </div>
-    <div class="card">
-      <h3>Corrections and Retractions</h3>
-      <p>Procedures for correcting the scholarly record will be established.</p>
-    </div>
-  </div>
+<h2 class="section-title">Publication Policies and Ethics</h2>
+
+<p class="section-intro">
+Proposed policies being developed before journal launch.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Publication Ethics</h3>
+<p>Research integrity, authorship, conflicts of interest and ethical compliance.</p>
+<a href="publication-ethics.html" class="link">Read Ethics Policy →</a>
+</div>
+
+<div class="card">
+<h3>Peer Review</h3>
+<p>An independent and transparent peer-review framework is planned.</p>
+<a href="reviewer-information.html" class="link">Reviewer Information →</a>
+</div>
+
+<div class="card">
+<h3>Open Access</h3>
+<p>The journal intends to make published research openly accessible.</p>
+<a href="policies.html" class="link">View Journal Policies →</a>
+</div>
+
+<div class="card">
+<h3>Corrections and Retractions</h3>
+<p>Procedures for correcting the scholarly record are proposed.</p>
+<a href="policies.html" class="link">Read Policies →</a>
+</div>
+
+</div>
 </section>
 
 <section class="container" id="authors">
-  <h2 class="section-title">Information for Authors</h2>
-  <p class="section-intro">
-    Author resources will be published before the journal begins accepting manuscripts.
-  </p>
-  <div class="card">
-    <h3>Manuscript Preparation</h3>
-    <p>
-      Detailed author guidelines, reference style, submission
-      procedures, copyright terms and publication charge policies
-      are currently under preparation.
-    </p>
-    <p><strong>Submissions:</strong> Not yet open.</p>
-  </div>
+<h2 class="section-title">Information for Authors</h2>
+
+<p class="section-intro">
+Resources for preparing scholarly manuscripts.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Author Guidelines</h3>
+<p>Preliminary information about manuscript preparation and research reporting.</p>
+<a href="author-guidelines.html" class="link">Read Guidelines →</a>
+</div>
+
+<div class="card">
+<h3>Author Resources</h3>
+<p>Access manuscript preparation resources and submission checklists.</p>
+<a href="author-resources.html" class="link">Explore Resources →</a>
+</div>
+
+<div class="card">
+<h3>Manuscript Templates</h3>
+<p>Download the blinded manuscript and separate title page templates.</p>
+<a href="submit-manuscript.html" class="link">View Templates →</a>
+</div>
+
+<div class="card">
+<h3>Submit Manuscript</h3>
+<p>Submission information and current journal submission status.</p>
+<a href="submit-manuscript.html" class="link">Submission Information →</a>
+</div>
+
+</div>
+
+<div class="notice">
+<strong>Submission Status:</strong>
+Manuscript submissions are not yet open. Please check the journal website for future announcements.
+</div>
 </section>
 
 <section class="container alt">
-  <h2 class="section-title">Current Issue and Archives</h2>
-  <p class="section-intro">
-    No issues have been published yet.
-  </p>
-  <div class="card">
-    <h3>Publication archive under development</h3>
-    <p>
-      Current and previous issues will be displayed here
-      after the journal officially begins publication.
-    </p>
-  </div>
+<h2 class="section-title">Current Issue and Archives</h2>
+
+<p class="section-intro">
+The first issue is forthcoming.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Current Issue</h3>
+<p>No articles have been published yet. Issue information will be displayed after publication begins.</p>
+<a href="current-issue.html" class="link">View Current Issue →</a>
+</div>
+
+<div class="card">
+<h3>Journal Archives</h3>
+<p>Volume and issue records will be added when the journal begins publishing.</p>
+<a href="archives.html" class="link">Browse Archives →</a>
+</div>
+
+</div>
 </section>
 
-<section class="container" id="contact">
-  <h2 class="section-title">Contact the Journal</h2>
-  <p class="section-intro">
-    For enquiries regarding the journal development project.
-  </p>
-  <div class="card">
-    <h3>Universal Publications</h3>
-    <p>Proposed publishing imprint</p>
-    <p>Founder: Nantha Kumar, BPT</p>
-    <p>Country: India</p>
-    <p>Email: ujrcs.editorial@gmail.com</p>
-  </div>
+<section class="container" id="announcements">
+<h2 class="section-title">Journal Announcements</h2>
+
+<p class="section-intro">
+Updates about the development of UJRCS.
+</p>
+
+<div class="announcement">
+<h3>UJRCS Journal Development Update</h3>
+<p>
+Universal Journal of Rehabilitation and Clinical Sciences
+is currently developing its editorial and publication infrastructure.
+</p>
+<p><strong>Status:</strong> Under development.</p>
+</div>
+
+<p>Further announcements will be published here when available.</p>
+</section>
+
+<section class="container alt" id="contact">
+<h2 class="section-title">Contact the Journal</h2>
+
+<p class="section-intro">
+For enquiries regarding the journal development project.
+</p>
+
+<div class="card">
+<h3>Universal Publications</h3>
+<p>Proposed publishing imprint</p>
+<p>Founder: Nantha Kumar, BPT</p>
+<p>Country: India</p>
+<p>Email: <a href="mailto:ujrcs.editorial@gmail.com">ujrcs.editorial@gmail.com</a></p>
+<a href="contact.html" class="link">Visit Contact Page →</a>
+</div>
 </section>
 
 <footer>
-  <div class="footer-grid">
-    <div>
-      <h3>UJRCS</h3>
-      <p>Universal Journal of Rehabilitation and Clinical Sciences</p>
-      <p>Research • Rehabilitation • Clinical Sciences</p>
-    </div>
-    <div>
-      <h3>Quick Links</h3>
-      <a href="#about">About the Journal</a>
-      <a href="#scope">Aims and Scope</a>
-      <a href="#editorial">Editorial Board</a>
-      <a href="#policies">Publication Policies</a>
-    </div>
-    <div>
-      <h3>Publishing Information</h3>
-      <p>Proposed imprint: Universal Publications</p>
-      <p>Journal status: Under development</p>
-      <p>ISSN: Not yet assigned</p>
-    </div>
-  </div>
-  <div class="copyright">
-    © 2026 Universal Journal of Rehabilitation and Clinical Sciences.
-    Website project under development.
-  </div>
+
+<div class="footer-grid">
+
+<div>
+<h3>UJRCS</h3>
+<p>Universal Journal of Rehabilitation and Clinical Sciences</p>
+<p>Research • Rehabilitation • Clinical Sciences</p>
+</div>
+
+<div>
+<h3>Quick Links</h3>
+<a href="about.html">About the Journal</a>
+<a href="#scope">Aims and Scope</a>
+<a href="editorial-board.html">Editorial Board</a>
+<a href="policies.html">Publication Policies</a>
+<a href="publication-ethics.html">Publication Ethics</a>
+</div>
+
+<div>
+<h3>For Authors and Reviewers</h3>
+<a href="author-guidelines.html">Author Guidelines</a>
+<a href="author-resources.html">Author Resources</a>
+<a href="submit-manuscript.html">Submit Manuscript</a>
+<a href="reviewer-information.html">Reviewer Information</a>
+</div>
+
+<div>
+<h3>Journal Information</h3>
+<a href="current-issue.html">Current Issue</a>
+<a href="archives.html">Archives</a>
+<a href="contact.html">Contact</a>
+<p>Proposed imprint: Universal Publications</p>
+<p>ISSN: Not yet assigned</p>
+</div>
+
+</div>
+
+<div class="copyright">
+© 2026 Universal Journal of Rehabilitation and Clinical Sciences.
+<br>
+Website project under development.
+</div>
+
 </footer>
 
-<section id="announcements" style="padding:30px 20px; background:#f4f6fa; margin:20px 0; border-radius:8px;">
-  <h2 style="color:#102A56; border-bottom:2px solid #244A7C; padding-bottom:10px;">
-    Journal Announcements
-  </h2>
-
-  <div style="background:white; padding:18px; border-left:4px solid #244A7C; margin-top:15px;">
-    <h3 style="color:#102A56;">UJRCS Journal Development Update</h3>
-    <p>
-      Universal Journal of Rehabilitation and Clinical Sciences is
-      currently developing its editorial and publication infrastructure.
-    </p>
-    <p><strong>Status:</strong> Under development.</p>
-  </div>
-
-  <p style="margin-top:15px;">
-    Further announcements will be published here when available.
-  </p>
-</section>
- 
 </body>
 </html>
