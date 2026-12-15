@@ -7,7 +7,7 @@
 
 <title>Submit Manuscript | UJRCS</title>
 
-<meta name="description" content="Manuscript submission procedure and author instructions for the Universal Journal of Rehabilitation and Clinical Sciences.">
+<meta name="description" content="Manuscript submission instructions and downloadable author templates for the Universal Journal of Rehabilitation and Clinical Sciences.">
 
 <meta name="robots" content="index, follow">
 
@@ -36,10 +36,6 @@ header {
 header h1 {
  margin: 0;
  font-size: 27px;
-}
-
-header p {
- margin: 6px 0 0;
 }
 
 nav {
@@ -73,8 +69,19 @@ h2, h3 {
  color: #102A56;
 }
 
-a {
- color: #164b91;
+.download-button {
+ display: inline-block;
+ background: #102A56;
+ color: white;
+ padding: 12px 18px;
+ margin: 8px 5px 8px 0;
+ border-radius: 6px;
+ text-decoration: none;
+ font-weight: bold;
+}
+
+.download-button:hover {
+ background: #164b91;
 }
 
 .submit-button {
@@ -115,6 +122,15 @@ footer {
 footer p {
  margin: 5px 0;
 }
+
+@media(max-width:600px) {
+ .container {
+  padding: 12px;
+ }
+ section {
+  padding: 17px;
+ }
+}
 </style>
 </head>
 
@@ -147,27 +163,55 @@ footer p {
 <p>Manuscript submissions are not currently open. The submission system and editorial arrangements are under development. Please wait for the official announcement before sending manuscripts.</p>
 </div>
 
+<h3>Step 1: Download Manuscript Templates</h3>
+
+<p>Authors should download and use the official UJRCS manuscript templates before preparing their documents.</p>
+
+<p><strong>1. Blinded Manuscript Template</strong></p>
+<a class="download-button"
+href="https://github.com/ujrcs/ujrcs.github.io/raw/refs/heads/main/UJRCS_Blinded_Manuscript_Template_.docx"
+target="_blank"
+rel="noopener noreferrer"
+download>
+Download Manuscript Template (DOCX)
+</a>
+
+<p><strong>2. Separate Title Page Template</strong></p>
+<a class="download-button"
+href="https://github.com/ujrcs/ujrcs.github.io/raw/refs/heads/main/UJRCS_Separate_Title_Page_Template_.docx"
+target="_blank"
+rel="noopener noreferrer"
+download>
+Download Title Page Template (DOCX)
+</a>
+
+<p>Authors should complete both templates according to the UJRCS Author Guidelines.</p>
+
+<h3>Step 2: Prepare Required Documents</h3>
+
+<ul>
+<li>Completed Blinded Manuscript (DOCX).</li>
+<li>Completed Separate Title Page (DOCX).</li>
+<li>Supplementary Files, if applicable.</li>
+<li>Ethics approval information and other required declarations, where applicable.</li>
+</ul>
+
+<h3>Step 3: Choose a Submission Method</h3>
+
 <div class="method">
 <h3>Option 1: Google Form Submission</h3>
 
-<p>Authors will be able to complete the online manuscript submission form and upload the required documents.</p>
+<p>Authors will be able to complete the online manuscript submission form and upload their required documents.</p>
 
 <a class="submit-button" href="#" aria-disabled="true" tabindex="-1">
 Google Form – Coming Soon
 </a>
-
-<p><strong>Required documents:</strong></p>
-<ul>
-<li>Blinded Manuscript (DOCX)</li>
-<li>Separate Title Page (DOCX)</li>
-<li>Supplementary Files, if applicable.</li>
-</ul>
 </div>
 
 <div class="method">
 <h3>Option 2: Email Submission</h3>
 
-<p>Authors will also be able to submit manuscripts through the official UJRCS editorial email after submissions officially open.</p>
+<p>Authors will also be able to submit manuscript documents through the official UJRCS editorial email after submissions officially open.</p>
 
 <p><strong>Official Editorial Email:</strong><br>
 ujrcs.editorial@gmail.com</p>
@@ -177,8 +221,8 @@ UJRCS Manuscript Submission – Corresponding Author Name</p>
 
 <p><strong>Required Email Attachments:</strong></p>
 <ul>
-<li>Blinded Manuscript (DOCX)</li>
-<li>Separate Title Page (DOCX)</li>
+<li>Blinded Manuscript (DOCX).</li>
+<li>Separate Title Page (DOCX).</li>
 <li>Supplementary Files, if applicable.</li>
 </ul>
 
@@ -189,16 +233,15 @@ Email Submission – Coming Soon
 </a>
 </div>
 
-<h3>General Submission Instructions</h3>
+<h3>Step 4: Review Before Submission</h3>
 
-<ol>
-<li>Read the UJRCS Author Guidelines.</li>
-<li>Prepare the blinded manuscript and separate title page.</li>
-<li>Check that all authors have approved the manuscript.</li>
-<li>Prepare ethics approval and informed consent information, where applicable.</li>
-<li>Complete the submission form or email procedure after submissions officially open.</li>
-<li>Keep the submission confirmation for your records.</li>
-</ol>
+<ul>
+<li>Check that all author details are correct.</li>
+<li>Ensure that the blinded manuscript does not contain identifying information.</li>
+<li>Confirm that all authors have approved the manuscript.</li>
+<li>Check the required ethical declarations.</li>
+<li>Keep a copy of all submitted documents.</li>
+</ul>
 
 <p>Submission does not guarantee acceptance or publication.</p>
 </section>
@@ -234,13 +277,9 @@ Email Submission – Coming Soon
 <section>
 <h2>4. Required Submission Documents</h2>
 
-<p>Authors should prepare the following documents:</p>
-
 <ol>
-<li><strong>Blinded Manuscript:</strong> The manuscript without author names, affiliations or identifying information.</li>
-
+<li><strong>Blinded Manuscript:</strong> Manuscript without author names, affiliations or identifying details.</li>
 <li><strong>Separate Title Page:</strong> Full manuscript title, author names, qualifications, affiliations and corresponding author details.</li>
-
 <li><strong>Supplementary Files:</strong> Additional tables, figures, datasets or supporting documents, if applicable.</li>
 </ol>
 
@@ -262,7 +301,7 @@ Email Submission – Coming Soon
 <li>Ensure tables and figures are appropriately labelled.</li>
 </ul>
 
-<p>Please refer to the UJRCS Author Guidelines for detailed manuscript preparation requirements.</p>
+<p>Please refer to the <a href="author-guidelines.html">UJRCS Author Guidelines</a> for detailed manuscript preparation requirements.</p>
 </section>
 
 <!-- 6. ETHICS -->
@@ -270,16 +309,14 @@ Email Submission – Coming Soon
 <section>
 <h2>6. Ethical and Originality Requirements</h2>
 
-<p>Authors must ensure that:</p>
-
 <ul>
-<li>The submitted work is original.</li>
-<li>The manuscript is not simultaneously submitted to another journal.</li>
-<li>All authors have approved the submitted version.</li>
-<li>Appropriate ethical approval has been obtained where required.</li>
-<li>Informed consent requirements have been addressed where applicable.</li>
-<li>Funding sources and conflicts of interest are disclosed.</li>
-<li>All sources are properly acknowledged.</li>
+<li>The submitted work must be original.</li>
+<li>The manuscript must not be simultaneously submitted to another journal.</li>
+<li>All authors must approve the submitted version.</li>
+<li>Appropriate ethical approval must be obtained where required.</li>
+<li>Informed consent requirements must be addressed where applicable.</li>
+<li>Funding sources and conflicts of interest must be disclosed.</li>
+<li>All sources must be properly acknowledged.</li>
 </ul>
 </section>
 
@@ -319,7 +356,6 @@ Email Submission – Coming Soon
 
 <div class="notice">
 <strong>Submissions are not currently open.</strong>
-
 <p>The UJRCS manuscript submission system is under development. Authors should not submit manuscripts through Google Form or email until an official announcement confirms that submissions have opened.</p>
 </div>
 </section>
