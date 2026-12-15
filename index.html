@@ -10,7 +10,6 @@
 <link rel="canonical" href="https://ujrcs.github.io/">
 
 <meta name="description" content="Universal Journal of Rehabilitation and Clinical Sciences (UJRCS), an academic journal project focused on physiotherapy, rehabilitation and clinical sciences.">
-
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#102A56">
 
@@ -37,7 +36,6 @@
 }
 
 *{margin:0;padding:0;box-sizing:border-box}
-
 html{scroll-behavior:smooth}
 
 body{
@@ -248,6 +246,74 @@ font-weight:bold;
 margin-bottom:15px;
 }
 
+/* Author submission highlight */
+
+.submission-section{
+background:var(--light);
+padding:38px 20px;
+}
+
+.submission-card{
+max-width:950px;
+margin:auto;
+background:white;
+border:1px solid #D9E2EF;
+border-radius:12px;
+padding:32px 28px;
+text-align:center;
+box-shadow:0 6px 22px rgba(16,42,86,.07);
+}
+
+.submission-label{
+display:inline-block;
+color:var(--blue);
+background:#EAF0F8;
+padding:5px 13px;
+border-radius:4px;
+font-size:11px;
+font-weight:bold;
+letter-spacing:1.5px;
+margin-bottom:12px;
+}
+
+.submission-card h2{
+color:var(--navy);
+font-size:27px;
+margin-bottom:8px;
+}
+
+.submission-card p{
+color:var(--muted);
+font-size:14px;
+margin-bottom:18px;
+}
+
+.submission-button{
+display:inline-block;
+background:var(--red);
+color:white;
+padding:14px 30px;
+border-radius:5px;
+font-size:14px;
+font-weight:bold;
+letter-spacing:.5px;
+border:2px solid var(--red);
+transition:.2s;
+}
+
+.submission-button:hover{
+background:#A92E38;
+border-color:#A92E38;
+transform:translateY(-2px);
+}
+
+.submission-status{
+display:block;
+margin-top:13px;
+font-size:12px;
+color:#8A5960;
+}
+
 .announcement{
 background:white;
 padding:22px;
@@ -279,7 +345,7 @@ border-top:4px solid var(--red);
 
 .footer-grid{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
 gap:30px;
 max-width:1120px;
 margin:auto;
@@ -321,6 +387,9 @@ nav a{padding:10px 8px;font-size:12px}
 .hero{padding:55px 7%}
 .container{padding:40px 18px}
 .notice{margin:20px 15px}
+.submission-card{padding:27px 18px}
+.submission-card h2{font-size:23px}
+.submission-button{padding:13px 22px}
 }
 </style>
 </head>
@@ -368,7 +437,6 @@ nav a{padding:10px 8px;font-size:12px}
 
 <section class="hero" id="home">
 <div class="hero-content">
-
 <span class="tag">PROPOSED OPEN ACCESS JOURNAL</span>
 
 <h2>Advancing Research in Rehabilitation and Clinical Sciences</h2>
@@ -381,7 +449,22 @@ across physiotherapy, rehabilitation and clinical sciences.
 
 <a href="#about" class="button">Explore the Journal</a>
 <a href="#scope" class="button outline">Explore Our Scope</a>
+</div>
+</section>
 
+<!-- Author Submission Highlight -->
+
+<section class="submission-section">
+<div class="submission-card">
+<span class="submission-label">FOR AUTHORS</span>
+<h2>Ready to Submit?</h2>
+<p>Find manuscript guidelines and download author templates.</p>
+<a href="submit-manuscript.html" class="submission-button">
+SUBMIT MANUSCRIPT →
+</a>
+<span class="submission-status">
+Manuscript submissions are not currently open.
+</span>
 </div>
 </section>
 
@@ -395,66 +478,51 @@ are not currently open.
 
 <section class="container" id="about">
 <h2 class="section-title">About the Journal</h2>
-
 <p class="section-intro">
 Building a platform for responsible academic communication.
 </p>
-
 <p>
 The Universal Journal of Rehabilitation and Clinical Sciences
 (UJRCS) is a proposed academic journal initiative intended to
 support the dissemination of scholarly research in
 physiotherapy, rehabilitation and related clinical disciplines.
 </p>
-
 <br>
-
 <p>
 The journal aims to encourage scientific communication,
 evidence-based clinical practice, interdisciplinary research
 and academic collaboration.
 </p>
-
 <br>
-
 <a href="about.html" class="link">Read More About UJRCS →</a>
 </section>
 
 <section class="container alt" id="scope">
 <h2 class="section-title">Aims and Scope</h2>
-
-<p class="section-intro">
-Proposed areas of academic interest.
-</p>
+<p class="section-intro">Proposed areas of academic interest.</p>
 
 <div class="grid">
-
 <div class="card">
 <h3>Physiotherapy</h3>
 <p>Musculoskeletal, neurological, cardiopulmonary and sports physiotherapy.</p>
 </div>
-
 <div class="card">
 <h3>Rehabilitation Sciences</h3>
 <p>Physical rehabilitation, functional recovery and disability studies.</p>
 </div>
-
 <div class="card">
 <h3>Clinical Research</h3>
 <p>Clinical trials, observational studies and evidence-based practice.</p>
 </div>
-
 <div class="card">
 <h3>Allied Health Sciences</h3>
 <p>Interdisciplinary healthcare research and professional education.</p>
 </div>
-
 </div>
 </section>
 
 <section class="container" id="editorial">
 <h2 class="section-title">Editorial Board</h2>
-
 <p class="section-intro">
 Editorial appointments will be announced after confirmation
 of qualified independent academic members.
@@ -474,73 +542,61 @@ will be published only after their consent and appointment.
 
 <section class="container alt" id="policies">
 <h2 class="section-title">Publication Policies and Ethics</h2>
-
 <p class="section-intro">
 Proposed policies being developed before journal launch.
 </p>
 
 <div class="grid">
-
 <div class="card">
 <h3>Publication Ethics</h3>
 <p>Research integrity, authorship, conflicts of interest and ethical compliance.</p>
 <a href="publication-ethics.html" class="link">Read Ethics Policy →</a>
 </div>
-
 <div class="card">
 <h3>Peer Review</h3>
 <p>An independent and transparent peer-review framework is planned.</p>
 <a href="reviewer-information.html" class="link">Reviewer Information →</a>
 </div>
-
 <div class="card">
 <h3>Open Access</h3>
 <p>The journal intends to make published research openly accessible.</p>
 <a href="policies.html" class="link">View Journal Policies →</a>
 </div>
-
 <div class="card">
 <h3>Corrections and Retractions</h3>
 <p>Procedures for correcting the scholarly record are proposed.</p>
 <a href="policies.html" class="link">Read Policies →</a>
 </div>
-
 </div>
 </section>
 
 <section class="container" id="authors">
 <h2 class="section-title">Information for Authors</h2>
-
 <p class="section-intro">
 Resources for preparing scholarly manuscripts.
 </p>
 
 <div class="grid">
-
 <div class="card">
 <h3>Author Guidelines</h3>
 <p>Preliminary information about manuscript preparation and research reporting.</p>
 <a href="author-guidelines.html" class="link">Read Guidelines →</a>
 </div>
-
 <div class="card">
 <h3>Author Resources</h3>
 <p>Access manuscript preparation resources and submission checklists.</p>
 <a href="author-resources.html" class="link">Explore Resources →</a>
 </div>
-
 <div class="card">
 <h3>Manuscript Templates</h3>
 <p>Download the blinded manuscript and separate title page templates.</p>
 <a href="submit-manuscript.html" class="link">View Templates →</a>
 </div>
-
 <div class="card">
 <h3>Submit Manuscript</h3>
 <p>Submission information and current journal submission status.</p>
 <a href="submit-manuscript.html" class="link">Submission Information →</a>
 </div>
-
 </div>
 
 <div class="notice">
@@ -551,34 +607,25 @@ Manuscript submissions are not yet open. Please check the journal website for fu
 
 <section class="container alt">
 <h2 class="section-title">Current Issue and Archives</h2>
-
-<p class="section-intro">
-The first issue is forthcoming.
-</p>
+<p class="section-intro">The first issue is forthcoming.</p>
 
 <div class="grid">
-
 <div class="card">
 <h3>Current Issue</h3>
 <p>No articles have been published yet. Issue information will be displayed after publication begins.</p>
 <a href="current-issue.html" class="link">View Current Issue →</a>
 </div>
-
 <div class="card">
 <h3>Journal Archives</h3>
 <p>Volume and issue records will be added when the journal begins publishing.</p>
 <a href="archives.html" class="link">Browse Archives →</a>
 </div>
-
 </div>
 </section>
 
 <section class="container" id="announcements">
 <h2 class="section-title">Journal Announcements</h2>
-
-<p class="section-intro">
-Updates about the development of UJRCS.
-</p>
+<p class="section-intro">Updates about the development of UJRCS.</p>
 
 <div class="announcement">
 <h3>UJRCS Journal Development Update</h3>
@@ -594,7 +641,6 @@ is currently developing its editorial and publication infrastructure.
 
 <section class="container alt" id="contact">
 <h2 class="section-title">Contact the Journal</h2>
-
 <p class="section-intro">
 For enquiries regarding the journal development project.
 </p>
@@ -610,7 +656,6 @@ For enquiries regarding the journal development project.
 </section>
 
 <footer>
-
 <div class="footer-grid">
 
 <div>
@@ -640,6 +685,13 @@ For enquiries regarding the journal development project.
 </div>
 
 <div>
+<h3>Our Digital Platforms</h3>
+<a href="https://shine-phyiostherapynk.netlify.app" target="_blank" rel="noopener noreferrer">Professional Website ↗</a>
+<a href="https://physiohub-learning.netlify.app" target="_blank" rel="noopener noreferrer">PhysioHub Learning ↗</a>
+</div>
+
+<div>
+<h3>Journal Information</h3>
 <a href="journal-information.html">Journal Information</a>
 <a href="current-issue.html">Current Issue</a>
 <a href="archives.html">Archives</a>
@@ -655,8 +707,8 @@ For enquiries regarding the journal development project.
 <br>
 Website project under development.
 </div>
-
 </footer>
 
 </body>
 </html>
+u
