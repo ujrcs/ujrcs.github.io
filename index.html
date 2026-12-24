@@ -4,13 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
 <title>UJRCS | Universal Journal of Rehabilitation and Clinical Sciences</title>
-
 <meta name="description" content="Universal Journal of Rehabilitation and Clinical Sciences (UJRCS), an independent academic journal project focused on physiotherapy, rehabilitation sciences and clinical research.">
-
 <link rel="canonical" href="https://ujrcs.github.io/">
-
 <meta property="og:title" content="UJRCS | Universal Journal of Rehabilitation and Clinical Sciences">
 <meta property="og:description" content="Research, rehabilitation and clinical sciences.">
 <meta property="og:url" content="https://ujrcs.github.io/">
@@ -19,753 +15,427 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
- font-family:Arial,Helvetica,sans-serif;
- color:#273449;
- line-height:1.7;
- background:#f5f7fb;
-}
+body{font-family:Arial,Helvetica,sans-serif;color:#273449;line-height:1.7;background:#f5f7fb}
 a{text-decoration:none;color:inherit}
-
-.topbar{
- background:#091c39;
- color:white;
- padding:12px 5%;
- display:flex;
- justify-content:space-between;
- flex-wrap:wrap;
- gap:8px;
- font-size:14px;
-}
-
-header{
- background:white;
- padding:25px 5%;
- display:flex;
- align-items:center;
- gap:22px;
- border-bottom:5px solid #c43d4b;
-}
-.logo{
- width:120px;
- height:auto;
- object-fit:contain;
-}
-.header-title h1{
- color:#102a56;
- font-size:25px;
- line-height:1.4;
-}
-.header-title p{
- color:#68758a;
- font-size:15px;
- letter-spacing:2px;
- margin-top:8px;
-}
-
-nav{
- background:#102a56;
- padding:12px 4%;
- display:flex;
- flex-wrap:wrap;
- align-items:center;
- gap:5px;
-}
-nav a{
- color:white;
- padding:10px 12px;
- font-size:15px;
- border-radius:4px;
-}
+.topbar{background:#091c39;color:white;padding:12px 5%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:14px}
+header{background:white;padding:25px 5%;display:flex;align-items:center;gap:22px;border-bottom:5px solid #c43d4b}
+.logo{width:120px;height:auto;object-fit:contain}
+.header-title h1{color:#102a56;font-size:25px;line-height:1.4}
+.header-title p{color:#68758a;font-size:15px;letter-spacing:2px;margin-top:8px}
+nav{background:#102a56;padding:12px 4%;display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+nav a{color:white;padding:10px 12px;font-size:15px;border-radius:4px}
 nav a:hover{background:#294875}
-nav .submit-link{
- background:#c43d4b;
- font-weight:bold;
-}
+nav .submit-link{background:#c43d4b;font-weight:bold}
 nav .submit-link:hover{background:#a92e3b}
-
-.hero{
- background:linear-gradient(120deg,#102a56,#244c7d);
- color:white;
- padding:85px 7%;
- border-bottom:8px solid #c43d4b;
-}
-.hero-content{
- max-width:1100px;
- margin:auto;
-}
-.hero-tag{
- display:inline-block;
- border:1px solid #b9cce4;
- border-radius:5px;
- padding:12px 22px;
- font-size:17px;
- letter-spacing:2px;
- margin-bottom:35px;
-}
-.hero h2{
- font-size:48px;
- line-height:1.28;
- max-width:850px;
- margin-bottom:30px;
-}
-.hero p{
- font-size:22px;
- line-height:1.8;
- color:#e0e8f3;
- max-width:950px;
-}
-.hero-buttons{
- display:flex;
- flex-wrap:wrap;
- gap:18px;
- margin-top:38px;
-}
-.hero-btn{
- display:inline-block;
- padding:17px 30px;
- border-radius:5px;
- font-size:17px;
- font-weight:bold;
-}
-.hero-btn.primary{
- background:white;
- color:#102a56;
-}
-.hero-btn.secondary{
- border:1px solid white;
- color:white;
-}
+.hero{background:linear-gradient(120deg,#102a56,#244c7d);color:white;padding:85px 7%;border-bottom:8px solid #c43d4b}
+.hero-content{max-width:1100px;margin:auto}
+.hero-tag{display:inline-block;border:1px solid #b9cce4;border-radius:5px;padding:12px 22px;font-size:17px;letter-spacing:2px;margin-bottom:35px}
+.hero h2{font-size:48px;line-height:1.28;max-width:850px;margin-bottom:30px}
+.hero p{font-size:22px;line-height:1.8;color:#e0e8f3;max-width:950px}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:18px;margin-top:38px}
+.hero-btn{display:inline-block;padding:17px 30px;border-radius:5px;font-size:17px;font-weight:bold}
+.hero-btn.primary{background:white;color:#102a56}
+.hero-btn.secondary{border:1px solid white;color:white}
 .hero-btn:hover{opacity:.88}
-
-.author-section{
- padding:65px 5%;
- background:#f5f7fb;
-}
-.author-card{
- max-width:1050px;
- margin:auto;
- background:white;
- border:1px solid #dce3ec;
- border-radius:18px;
- padding:48px 35px;
- text-align:center;
- box-shadow:0 5px 20px rgba(16,42,86,.07);
-}
-.author-label{
- display:inline-block;
- background:#e9f0f8;
- color:#294b76;
- padding:9px 22px;
- border-radius:6px;
- font-weight:bold;
- letter-spacing:2px;
- margin-bottom:22px;
-}
-.author-card h2{
- color:#102a56;
- font-size:36px;
- margin-bottom:18px;
-}
-.author-card p{
- color:#748094;
- font-size:20px;
- max-width:750px;
- margin:0 auto 30px;
-}
-.submit-button{
- display:inline-block;
- background:#c43d4b;
- color:white;
- padding:20px 40px;
- border-radius:6px;
- font-size:20px;
- font-weight:bold;
-}
+.author-section{padding:65px 5%;background:#f5f7fb}
+.author-card{max-width:1050px;margin:auto;background:white;border:1px solid #dce3ec;border-radius:18px;padding:48px 35px;text-align:center;box-shadow:0 5px 20px rgba(16,42,86,.07)}
+.author-label{display:inline-block;background:#e9f0f8;color:#294b76;padding:9px 22px;border-radius:6px;font-weight:bold;letter-spacing:2px;margin-bottom:22px}
+.author-card h2{color:#102a56;font-size:36px;margin-bottom:18px}
+.author-card p{color:#748094;font-size:20px;max-width:750px;margin:0 auto 30px}
+.submit-button{display:inline-block;background:#c43d4b;color:white;padding:20px 40px;border-radius:6px;font-size:20px;font-weight:bold}
 .submit-button:hover{background:#a92e3b}
-.submit-status{
- color:#356047;
- font-size:17px;
- margin-top:22px;
-}
-
-.container{
- width:88%;
- max-width:1150px;
- margin:auto;
-}
+.submit-status{color:#356047;font-size:17px;margin-top:22px}
+.container{width:88%;max-width:1150px;margin:auto}
 section.content-section{padding:65px 0}
-.section-heading{
- text-align:center;
- margin-bottom:35px;
-}
-.section-heading h2{
- color:#102a56;
- font-size:30px;
- margin-bottom:10px;
-}
-.section-heading p{
- color:#738094;
- font-size:15px;
-}
-.intro-text{
- max-width:950px;
- margin:auto;
- text-align:center;
- font-size:17px;
- color:#526075;
-}
-
+.section-heading{text-align:center;margin-bottom:35px}
+.section-heading h2{color:#102a56;font-size:30px;margin-bottom:10px}
+.section-heading p{color:#738094;font-size:15px}
+.intro-text{max-width:950px;margin:auto;text-align:center;font-size:17px;color:#526075}
 .soft-section{background:#edf2f8}
-.card-grid{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:22px;
-}
-.card{
- background:white;
- border:1px solid #e2e8f0;
- border-radius:8px;
- padding:28px;
- box-shadow:0 4px 14px rgba(0,0,0,.04);
-}
-.card h3{
- color:#102a56;
- font-size:20px;
- margin-bottom:12px;
-}
-.card p{
- color:#647187;
- font-size:15px;
-}
-.card-link{
- display:inline-block;
- color:#174c91;
- font-size:14px;
- font-weight:bold;
- margin-top:17px;
-}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:white;border:1px solid #e2e8f0;border-radius:8px;padding:28px;box-shadow:0 4px 14px rgba(0,0,0,.04)}
+.card h3{color:#102a56;font-size:20px;margin-bottom:12px}
+.card p{color:#647187;font-size:15px}
+.card-link{display:inline-block;color:#174c91;font-size:14px;font-weight:bold;margin-top:17px}
 .card-link:hover{text-decoration:underline}
-
-.team-card{
- text-align:center;
- border-top:5px solid #c43d4b;
-}
+.team-card{text-align:center;border-top:5px solid #c43d4b}
 .team-card h3{font-size:21px}
-.team-role{
- color:#c43d4b;
- font-weight:bold;
- font-size:14px;
- margin-bottom:10px;
-}
-
-.policy-box{
- background:white;
- border-left:5px solid #102a56;
- padding:27px;
- border-radius:5px;
- margin-top:25px;
-}
-.policy-box h3{
- color:#102a56;
- margin-bottom:8px;
-}
-
-.template-section{
- background:#102a56;
- color:white;
- padding:55px 30px;
- border-radius:10px;
- text-align:center;
-}
-.template-section h2{
- font-size:30px;
- margin-bottom:12px;
-}
-.template-section p{
- color:#e0e8f3;
- font-size:16px;
- max-width:750px;
- margin:0 auto;
-}
-
-.issue-card{
- background:white;
- padding:35px;
- border:1px solid #dfe6ef;
- border-radius:9px;
- text-align:center;
-}
-.issue-label{
- display:inline-block;
- background:#e9f0f8;
- color:#102a56;
- padding:7px 17px;
- border-radius:20px;
- font-size:13px;
- font-weight:bold;
- margin-bottom:15px;
-}
-.issue-card h3{
- color:#102a56;
- font-size:24px;
-}
-
-.contact-card{
- background:white;
- padding:30px;
- border:1px solid #e2e8f0;
- border-radius:8px;
-}
-.contact-card p{
- margin:8px 0;
- font-size:15px;
-}
-
-footer{
- background:#091c39;
- color:white;
- padding:50px 6% 20px;
-}
-.footer-grid{
- display:grid;
- grid-template-columns:2fr 1fr 1fr 1fr;
- gap:30px;
- max-width:1200px;
- margin:auto;
-}
-footer h3{
- font-size:18px;
- margin-bottom:15px;
-}
-footer p,footer a{
- color:#d1d9e6;
- font-size:14px;
-}
-footer a{
- display:block;
- margin:8px 0;
-}
-footer a:hover{
- color:white;
- text-decoration:underline;
-}
-.footer-bottom{
- border-top:1px solid #344660;
- margin-top:35px;
- padding-top:20px;
- text-align:center;
- color:#bdc9d8;
- font-size:13px;
-}
-
+.team-role{color:#c43d4b;font-weight:bold;font-size:14px;margin-bottom:10px}
+.policy-box{background:white;border-left:5px solid #102a56;padding:27px;border-radius:5px;margin-top:25px}
+.policy-box h3{color:#102a56;margin-bottom:8px}
+.template-section{background:#102a56;color:white;padding:55px 30px;border-radius:10px;text-align:center}
+.template-section h2{font-size:30px;margin-bottom:12px}
+.template-section p{color:#e0e8f3;font-size:16px;max-width:750px;margin:0 auto}
+.issue-card{background:white;padding:35px;border:1px solid #dfe6ef;border-radius:9px;text-align:center}
+.issue-label{display:inline-block;background:#e9f0f8;color:#102a56;padding:7px 17px;border-radius:20px;font-size:13px;font-weight:bold;margin-bottom:15px}
+.issue-card h3{color:#102a56;font-size:24px}
+.certificate-card{background:white;border:1px solid #dce3ec;border-top:5px solid #c43d4b;border-radius:10px;padding:40px;text-align:center;max-width:950px;margin:auto;box-shadow:0 4px 14px rgba(0,0,0,.04)}
+.certificate-card h3{color:#102a56;font-size:26px;margin-bottom:14px}
+.certificate-card p{color:#647187;font-size:16px;max-width:750px;margin:0 auto}
+.certificate-label{display:inline-block;background:#e9f0f8;color:#102a56;padding:8px 18px;border-radius:20px;font-size:13px;font-weight:bold;margin-bottom:18px}
+.contact-card{background:white;padding:30px;border:1px solid #e2e8f0;border-radius:8px}
+.contact-card p{margin:8px 0;font-size:15px}
+footer{background:#091c39;color:white;padding:50px 6% 20px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;max-width:1200px;margin:auto}
+footer h3{font-size:18px;margin-bottom:15px}
+footer p,footer a{color:#d1d9e6;font-size:14px}
+footer a{display:block;margin:8px 0}
+footer a:hover{color:white;text-decoration:underline}
+.footer-bottom{border-top:1px solid #344660;margin-top:35px;padding-top:20px;text-align:center;color:#bdc9d8;font-size:13px}
 @media(max-width:850px){
- .card-grid{grid-template-columns:repeat(2,1fr)}
- .footer-grid{grid-template-columns:repeat(2,1fr)}
- .hero h2{font-size:40px}
+.card-grid{grid-template-columns:repeat(2,1fr)}
+.footer-grid{grid-template-columns:repeat(2,1fr)}
+.hero h2{font-size:40px}
 }
 @media(max-width:600px){
- .topbar{
-  display:block;
-  padding:12px 5%;
-  font-size:14px;
- }
- .topbar span{display:block;margin-bottom:5px}
- header{padding:22px 5%;gap:15px}
- .logo{width:105px}
- .header-title h1{font-size:21px}
- .header-title p{font-size:13px;letter-spacing:1px}
- nav{padding:12px 4%;gap:4px}
- nav a{font-size:14px;padding:10px}
- .hero{padding:75px 7%}
- .hero-tag{font-size:15px;padding:12px 18px}
- .hero h2{font-size:38px}
- .hero p{font-size:20px}
- .hero-buttons{flex-direction:column;align-items:flex-start}
- .hero-btn{font-size:17px;padding:17px 30px}
- .author-section{padding:65px 5%}
- .author-card{padding:45px 22px}
- .author-card h2{font-size:32px}
- .author-card p{font-size:18px}
- .submit-button{font-size:18px;padding:18px 28px}
- .submit-status{font-size:16px}
- .container{width:90%}
- section.content-section{padding:50px 0}
- .section-heading h2{font-size:26px}
- .card-grid{grid-template-columns:1fr}
- .footer-grid{grid-template-columns:1fr}
+.topbar{display:block;padding:12px 5%;font-size:14px}
+.topbar span{display:block;margin-bottom:5px}
+header{padding:22px 5%;gap:15px}
+.logo{width:105px}
+.header-title h1{font-size:21px}
+.header-title p{font-size:13px;letter-spacing:1px}
+nav{padding:12px 4%;gap:4px}
+nav a{font-size:14px;padding:10px}
+.hero{padding:75px 7%}
+.hero-tag{font-size:15px;padding:12px 18px}
+.hero h2{font-size:38px}
+.hero p{font-size:20px}
+.hero-buttons{flex-direction:column;align-items:flex-start}
+.hero-btn{font-size:17px;padding:17px 30px}
+.author-section{padding:65px 5%}
+.author-card{padding:45px 22px}
+.author-card h2{font-size:32px}
+.author-card p{font-size:18px}
+.submit-button{font-size:18px;padding:18px 28px}
+.submit-status{font-size:16px}
+.container{width:90%}
+section.content-section{padding:50px 0}
+.section-heading h2{font-size:26px}
+.card-grid{grid-template-columns:1fr}
+.footer-grid{grid-template-columns:1fr}
+.certificate-card{padding:30px 20px}
 }
 </style>
 </head>
 
 <body>
-
 <div class="topbar">
- <span>Independent Academic Journal Project</span>
- <span>India | Open Access Vision</span>
+<span>Independent Academic Journal Project</span>
+<span>India | Open Access Vision</span>
 </div>
 
 <header>
- <img src="UJRCS_Logo.png" alt="UJRCS Logo" class="logo">
- <div class="header-title">
-  <h1>Universal Journal of Rehabilitation and Clinical Sciences</h1>
-  <p>RESEARCH • REHABILITATION • CLINICAL SCIENCES</p>
- </div>
+<img src="UJRCS_Logo.png" alt="UJRCS Logo" class="logo">
+<div class="header-title">
+<h1>Universal Journal of Rehabilitation and Clinical Sciences</h1>
+<p>RESEARCH • REHABILITATION • CLINICAL SCIENCES</p>
+</div>
 </header>
 
 <nav>
- <a href="index.html">Home</a>
- <a href="about.html">About</a>
- <a href="aims-and-scope.html">Aims &amp; Scope</a>
- <a href="editorial-board.html">Editorial Board</a>
- <a href="policies.html">Policies</a>
- <a href="copyright-and-licensing.html">Copyright &amp; Licensing</a>
- <a href="publication-charges.html">Publication Charges</a>
- <a href="publication-ethics.html">Ethics</a>
- <a href="author-guidelines.html">For Authors</a>
- <a href="author-resources.html">Author Resources</a>
- <a class="submit-link" href="submit-manuscript.html">Submit Manuscript</a>
- <a href="reviewer-recruitment.html">Reviewer Recruitment</a>
- <a href="reviewer-information.html">Reviewers</a>
- <a href="current-issue.html">Current Issue</a>
- <a href="journal-information.html">Journal Information</a>
- <a href="articles/">Published Articles</a>
- <a href="archives.html">Archives</a>
- <a href="contact.html">Contact</a>
- <a href="manuscript-submission-process.html">Submission Process</a>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="aims-and-scope.html">Aims &amp; Scope</a>
+<a href="editorial-board.html">Editorial Board</a>
+<a href="policies.html">Policies</a>
+<a href="copyright-and-licensing.html">Copyright &amp; Licensing</a>
+<a href="publication-charges.html">Publication Charges</a>
+<a href="publication-ethics.html">Ethics</a>
+<a href="author-guidelines.html">For Authors</a>
+<a href="author-resources.html">Author Resources</a>
+<a class="submit-link" href="submit-manuscript.html">Submit Manuscript</a>
+<a href="reviewer-recruitment.html">Reviewer Recruitment</a>
+<a href="reviewer-information.html">Reviewers</a>
+<a href="current-issue.html">Current Issue</a>
+<a href="journal-information.html">Journal Information</a>
+<a href="articles/">Published Articles</a>
+<a href="archives.html">Archives</a>
+<a href="contact.html">Contact</a>
+<a href="manuscript-submission-process.html">Submission Process</a>
 </nav>
 
 <main>
-
 <div class="hero">
- <div class="hero-content">
-  <span class="hero-tag">INDEPENDENT ACADEMIC JOURNAL PROJECT</span>
-
-  <h2>Advancing Research in Physiotherapy, Rehabilitation and Clinical Sciences</h2>
-
-  <p>
-   The Universal Journal of Rehabilitation and Clinical Sciences (UJRCS)
-   is an independent academic journal project focused on physiotherapy
-   research, rehabilitation sciences, clinical research and interdisciplinary
-   healthcare knowledge.
-  </p>
-
-  <div class="hero-buttons">
-   <a class="hero-btn primary" href="about.html">Explore the Journal</a>
-   <a class="hero-btn secondary" href="aims-and-scope.html">Explore Our Scope</a>
-  </div>
- </div>
+<div class="hero-content">
+<span class="hero-tag">INDEPENDENT ACADEMIC JOURNAL PROJECT</span>
+<h2>Advancing Research in Physiotherapy, Rehabilitation and Clinical Sciences</h2>
+<p>The Universal Journal of Rehabilitation and Clinical Sciences (UJRCS) is an independent academic journal project focused on physiotherapy research, rehabilitation sciences, clinical research and interdisciplinary healthcare knowledge.</p>
+<div class="hero-buttons">
+<a class="hero-btn primary" href="about.html">Explore the Journal</a>
+<a class="hero-btn secondary" href="aims-and-scope.html">Explore Our Scope</a>
+</div>
+</div>
 </div>
 
 <section class="author-section">
- <div class="author-card">
-  <span class="author-label">FOR AUTHORS</span>
-  <h2>Ready to Submit?</h2>
-  <p>
-   Find manuscript guidelines and download author templates
-   before preparing your manuscript.
-  </p>
-  <a class="submit-button" href="submit-manuscript.html">
-   SUBMIT MANUSCRIPT →
-  </a>
-  <div class="submit-status">
-   Manuscript submissions are now open. Authors are welcome to submit their research manuscripts.
-  </div>
- </div>
+<div class="author-card">
+<span class="author-label">FOR AUTHORS</span>
+<h2>Ready to Submit?</h2>
+<p>Find manuscript guidelines and download author templates before preparing your manuscript.</p>
+<a class="submit-button" href="submit-manuscript.html">SUBMIT MANUSCRIPT →</a>
+<div class="submit-status">Manuscript submissions are now open. Authors are welcome to submit their research manuscripts.</div>
+</div>
 </section>
 
 <section class="content-section">
- <div class="container">
-  <div class="section-heading">
-   <h2>About UJRCS</h2>
-   <p>Universal Journal of Rehabilitation and Clinical Sciences</p>
-  </div>
-  <p class="intro-text">
-   The Universal Journal of Rehabilitation and Clinical Sciences (UJRCS)
-   is an independent academic journal project focused on promoting research
-   and scholarly communication in physiotherapy, rehabilitation sciences,
-   clinical research and interdisciplinary healthcare.
-  </p>
-  <div style="text-align:center;margin-top:25px">
-   <a class="card-link" href="about.html">READ MORE ABOUT UJRCS →</a>
-  </div>
- </div>
+<div class="container">
+<div class="section-heading">
+<h2>About UJRCS</h2>
+<p>Universal Journal of Rehabilitation and Clinical Sciences</p>
+</div>
+<p class="intro-text">The Universal Journal of Rehabilitation and Clinical Sciences (UJRCS) is an independent academic journal project focused on promoting research and scholarly communication in physiotherapy, rehabilitation sciences, clinical research and interdisciplinary healthcare.</p>
+<div style="text-align:center;margin-top:25px">
+<a class="card-link" href="about.html">READ MORE ABOUT UJRCS →</a>
+</div>
+</div>
 </section>
 
 <section class="content-section soft-section">
- <div class="container">
-  <div class="section-heading">
-   <h2>Aims &amp; Scope</h2>
-   <p>Research areas covered by the journal.</p>
-  </div>
-
-  <div class="card-grid">
-   <div class="card">
-    <h3>Physiotherapy</h3>
-    <p>Research in musculoskeletal, neurological, cardiopulmonary and sports physiotherapy.</p>
-   </div>
-   <div class="card">
-    <h3>Rehabilitation Sciences</h3>
-    <p>Rehabilitation interventions, functional recovery and evidence-based clinical practice.</p>
-   </div>
-   <div class="card">
-    <h3>Clinical Research</h3>
-    <p>Clinical investigations, observational studies, case reports and interdisciplinary research.</p>
-   </div>
-  </div>
-
-  <div style="text-align:center;margin-top:25px">
-   <a class="card-link" href="aims-and-scope.html">EXPLORE OUR SCOPE →</a>
-  </div>
- </div>
+<div class="container">
+<div class="section-heading">
+<h2>Aims &amp; Scope</h2>
+<p>Research areas covered by the journal.</p>
+</div>
+<div class="card-grid">
+<div class="card"><h3>Physiotherapy</h3><p>Research in musculoskeletal, neurological, cardiopulmonary and sports physiotherapy.</p></div>
+<div class="card"><h3>Rehabilitation Sciences</h3><p>Rehabilitation interventions, functional recovery and evidence-based clinical practice.</p></div>
+<div class="card"><h3>Clinical Research</h3><p>Clinical investigations, observational studies, case reports and interdisciplinary research.</p></div>
+</div>
+<div style="text-align:center;margin-top:25px">
+<a class="card-link" href="aims-and-scope.html">EXPLORE OUR SCOPE →</a>
+</div>
+</div>
 </section>
 
 <section class="content-section">
- <div class="container">
-  <div class="section-heading">
-   <h2>Editorial Board</h2>
-   <p>Meet the journal's editorial team.</p>
-  </div>
-
-  <div class="card-grid">
-   <div class="card team-card">
-    <h3>Nantha Kumar</h3>
-    <div class="team-role">Founder &amp; Managing Editor</div>
-    <p>Bachelor of Physiotherapy (BPT)</p>
-    <a class="card-link" href="founder-nantha-kumar.html">VIEW PROFILE →</a>
-   </div>
-
-   <div class="card team-card">
-    <h3>Shanmuha Priya</h3>
-    <div class="team-role">Editor-in-Chief</div>
-    <p>Master of Physiotherapy (MPT)</p>
-    <a class="card-link" href="editor-in-chief-shanmuha-priya.html">VIEW PROFILE →</a>
-   </div>
-
-   <div class="card team-card">
-    <h3>Gokula Krishnan</h3>
-    <div class="team-role">Associate Editor</div>
-    <p>Bachelor of Physiotherapy (BPT)</p>
-    <a class="card-link" href="associate-editor-gokula-krishnan.html">VIEW PROFILE →</a>
-   </div>
-  </div>
-
-  <div style="text-align:center;margin-top:25px">
-   <a class="card-link" href="editorial-board.html">VIEW FULL EDITORIAL BOARD →</a>
-  </div>
- </div>
+<div class="container">
+<div class="section-heading">
+<h2>Editorial Board</h2>
+<p>Meet the journal's editorial team.</p>
+</div>
+<div class="card-grid">
+<div class="card team-card">
+<h3>Nantha Kumar</h3>
+<div class="team-role">Founder &amp; Publisher</div>
+<p>Bachelor of Physiotherapy (BPT)</p>
+<a class="card-link" href="founder-nantha-kumar.html">VIEW PROFILE →</a>
+</div>
+<div class="card team-card">
+<h3>Shanmuha Priya</h3>
+<div class="team-role">Editor-in-Chief</div>
+<p>Master of Physiotherapy (MPT)</p>
+<a class="card-link" href="editor-in-chief-shanmuha-priya.html">VIEW PROFILE →</a>
+</div>
+<div class="card team-card">
+<h3>Gokula Krishnan</h3>
+<div class="team-role">Associate Editor</div>
+<p>Bachelor of Physiotherapy (BPT)</p>
+<a class="card-link" href="associate-editor-gokula-krishnan.html">VIEW PROFILE →</a>
+</div>
+<div class="card team-card">
+<h3>Jaya Priya</h3>
+<div class="team-role">Editor</div>
+<p>Bachelor of Physiotherapy (BPT)</p>
+<a class="card-link" href="editorial-board.html">VIEW EDITORIAL BOARD →</a>
+</div>
+</div>
+<div style="text-align:center;margin-top:25px">
+<a class="card-link" href="editorial-board.html">VIEW FULL EDITORIAL BOARD →</a>
+</div>
+</div>
 </section>
 
 <section class="content-section soft-section">
- <div class="container">
-  <div class="section-heading">
-   <h2>Publication Policies</h2>
-   <p>Editorial principles and publication information.</p>
-  </div>
-
-  <div class="card-grid">
-   <div class="card">
-    <h3>Publication Ethics</h3>
-    <p>Ethical responsibilities and standards for authors, editors and reviewers.</p>
-    <a class="card-link" href="publication-ethics.html">READ MORE →</a>
-   </div>
-
-   <div class="card">
-    <h3>Peer Review Policy</h3>
-    <p>Information about the journal's independent external peer-review framework.</p>
-    <a class="card-link" href="policies.html">READ POLICY →</a>
-   </div>
-
-   <div class="card">
-    <h3>Copyright &amp; Licensing</h3>
-    <p>Information about copyright ownership and licensing arrangements.</p>
-    <a class="card-link" href="copyright-and-licensing.html">READ MORE →</a>
-   </div>
-  </div>
- </div>
+<div class="container">
+<div class="section-heading">
+<h2>Publication Policies</h2>
+<p>Editorial principles and publication information.</p>
+</div>
+<div class="card-grid">
+<div class="card">
+<h3>Publication Ethics</h3>
+<p>Ethical responsibilities and standards for authors, editors and reviewers.</p>
+<a class="card-link" href="publication-ethics.html">READ MORE →</a>
+</div>
+<div class="card">
+<h3>Peer Review Policy</h3>
+<p>Information about the journal's independent external peer-review framework.</p>
+<a class="card-link" href="policies.html">READ POLICY →</a>
+</div>
+<div class="card">
+<h3>Copyright &amp; Licensing</h3>
+<p>Information about copyright ownership and licensing arrangements.</p>
+<a class="card-link" href="copyright-and-licensing.html">READ MORE →</a>
+</div>
+</div>
+</div>
 </section>
 
 <section class="content-section">
- <div class="container">
-  <div class="section-heading">
-   <h2>Author Resources</h2>
-   <p>Everything authors need to prepare their manuscripts.</p>
-  </div>
-
-  <div class="card-grid">
-   <div class="card">
-    <h3>Author Guidelines</h3>
-    <p>Read manuscript preparation instructions and author requirements.</p>
-    <a class="card-link" href="author-guidelines.html">VIEW GUIDELINES →</a>
-   </div>
-
-   <div class="card">
-    <h3>Manuscript Templates</h3>
-    <p>Download the blinded manuscript and separate title page templates.</p>
-    <a class="card-link" href="author-resources.html">DOWNLOAD TEMPLATES →</a>
-   </div>
-
-   <div class="card">
-    <h3>Submission Process</h3>
-    <p>Learn about the manuscript submission procedure.</p>
-    <a class="card-link" href="manuscript-submission-process.html">VIEW PROCEDURE →</a>
-   </div>
-  </div>
- </div>
+<div class="container">
+<div class="section-heading">
+<h2>Author Resources</h2>
+<p>Everything authors need to prepare their manuscripts.</p>
+</div>
+<div class="card-grid">
+<div class="card">
+<h3>Author Guidelines</h3>
+<p>Read manuscript preparation instructions and author requirements.</p>
+<a class="card-link" href="author-guidelines.html">VIEW GUIDELINES →</a>
+</div>
+<div class="card">
+<h3>Manuscript Templates</h3>
+<p>Download the blinded manuscript and separate title page templates.</p>
+<a class="card-link" href="author-resources.html">DOWNLOAD TEMPLATES →</a>
+</div>
+<div class="card">
+<h3>Submission Process</h3>
+<p>Learn about the manuscript submission procedure.</p>
+<a class="card-link" href="manuscript-submission-process.html">VIEW PROCEDURE →</a>
+</div>
+</div>
+</div>
 </section>
 
 <section class="content-section soft-section">
- <div class="container">
-  <div class="template-section">
-   <h2>Prepare Your Manuscript</h2>
-   <p>
-    Review the author guidelines and download the required manuscript
-    templates before preparing your research paper.
-   </p>
-   <div style="margin-top:25px">
-    <a class="submit-button" href="author-resources.html">
-     ACCESS AUTHOR RESOURCES →
-    </a>
-   </div>
-  </div>
- </div>
+<div class="container">
+<div class="template-section">
+<h2>Prepare Your Manuscript</h2>
+<p>Review the author guidelines and download the required manuscript templates before preparing your research paper.</p>
+<div style="margin-top:25px">
+<a class="submit-button" href="author-resources.html">ACCESS AUTHOR RESOURCES →</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Certificate of Publication -->
+<section class="content-section">
+<div class="container">
+<div class="section-heading">
+<h2>Certificate of Publication</h2>
+<p>Recognising authors' scholarly contributions.</p>
+</div>
+<div class="certificate-card">
+<span class="certificate-label">AUTHOR RECOGNITION</span>
+<h3>Digital Certificate of Publication</h3>
+<p>Authors of articles successfully accepted and published in the Universal Journal of Rehabilitation and Clinical Sciences (UJRCS) will receive a digital Certificate of Publication acknowledging their scholarly contribution.</p>
+</div>
+</div>
 </section>
 
 <section class="content-section">
- <div class="container">
-  <div class="section-heading">
-   <h2>Current Issue</h2>
-   <p>Journal issue information.</p>
-  </div>
-
-  <div class="issue-card">
-   <span class="issue-label">FIRST ISSUE PLANNED</span>
-   <h3>Volume 1, Issue 1</h3>
-   <p>January – June 2027</p>
-   <p style="margin-top:12px;color:#68758a">
-    The first issue is planned for the January–June 2027 period.
-   </p>
-   <a class="card-link" href="current-issue.html">VIEW CURRENT ISSUE →</a>
-  </div>
- </div>
+<div class="container">
+<div class="section-heading">
+<h2>Current Issue</h2>
+<p>Journal issue information.</p>
+</div>
+<div class="issue-card">
+<span class="issue-label">FIRST ISSUE PLANNED</span>
+<h3>Volume 1, Issue 1</h3>
+<p>January – June 2027</p>
+<p style="margin-top:12px;color:#68758a">The first issue is planned for the January–June 2027 period.</p>
+<a class="card-link" href="current-issue.html">VIEW CURRENT ISSUE →</a>
+</div>
+</div>
 </section>
 
 <section class="content-section soft-section">
- <div class="container">
-  <div class="section-heading">
-   <h2>Journal Archives</h2>
-   <p>Explore journal issues and published articles.</p>
-  </div>
-
-  <div class="issue-card">
-   <h3>UJRCS Archives</h3>
-   <p style="margin-top:10px;color:#68758a">
-    Journal issue records will be listed here as issues are published.
-   </p>
-   <a class="card-link" href="archives.html">VIEW ARCHIVES →</a>
-  </div>
- </div>
+<div class="container">
+<div class="section-heading">
+<h2>Journal Archives</h2>
+<p>Explore journal issues and published articles.</p>
+</div>
+<div class="issue-card">
+<h3>UJRCS Archives</h3>
+<p style="margin-top:10px;color:#68758a">Journal issue records will be listed here as issues are published.</p>
+<a class="card-link" href="archives.html">VIEW ARCHIVES →</a>
+</div>
+</div>
 </section>
 
 <section class="content-section">
- <div class="container">
-  <div class="section-heading">
-   <h2>Reviewer Information</h2>
-   <p>Contribute to scholarly evaluation and academic quality.</p>
-  </div>
-
-  <div class="card-grid">
-   <div class="card">
-    <h3>Reviewer Guidelines</h3>
-    <p>Information about reviewer responsibilities and evaluation principles.</p>
-    <a class="card-link" href="reviewer-information.html">VIEW GUIDELINES →</a>
-   </div>
-
-   <div class="card">
-    <h3>Reviewer Recruitment</h3>
-    <p>Information for qualified subject experts interested in reviewer participation.</p>
-    <a class="card-link" href="reviewer-recruitment.html">LEARN MORE →</a>
-   </div>
-
-   <div class="card">
-    <h3>Journal Information</h3>
-    <p>Learn more about the journal's editorial and publication arrangements.</p>
-    <a class="card-link" href="journal-information.html">READ MORE →</a>
-   </div>
-  </div>
- </div>
+<div class="container">
+<div class="section-heading">
+<h2>Reviewer Information</h2>
+<p>Contribute to scholarly evaluation and academic quality.</p>
+</div>
+<div class="card-grid">
+<div class="card">
+<h3>Reviewer Guidelines</h3>
+<p>Information about reviewer responsibilities and evaluation principles.</p>
+<a class="card-link" href="reviewer-information.html">VIEW GUIDELINES →</a>
+</div>
+<div class="card">
+<h3>Reviewer Recruitment</h3>
+<p>Information for qualified subject experts interested in reviewer participation.</p>
+<a class="card-link" href="reviewer-recruitment.html">LEARN MORE →</a>
+</div>
+<div class="card">
+<h3>Journal Information</h3>
+<p>Learn more about the journal's editorial and publication arrangements.</p>
+<a class="card-link" href="journal-information.html">READ MORE →</a>
+</div>
+</div>
+</div>
 </section>
 
 <section class="content-section soft-section">
- <div class="container">
-  <div class="section-heading">
-   <h2>Contact UJRCS</h2>
-   <p>For journal-related enquiries and communication.</p>
-  </div>
-
-  <div class="contact-card">
-   <p><strong>Journal:</strong> Universal Journal of Rehabilitation and Clinical Sciences</p>
-   <p><strong>Abbreviation:</strong> UJRCS</p>
-   <p><strong>Founder:</strong> Nantha Kumar, BPT</p>
-   <p><strong>Managing Editor:</strong> Nantha Kumar, BPT</p>
-   <p><strong>Publishing initiative:</strong> Universal Publications</p>
-   <p><strong>Website:</strong> <a href="https://ujrcs.github.io/" style="color:#174c91">https://ujrcs.github.io/</a></p>
-   <div style="margin-top:15px">
-    <a class="card-link" href="contact.html">CONTACT THE JOURNAL →</a>
-   </div>
-  </div>
- </div>
+<div class="container">
+<div class="section-heading">
+<h2>Contact UJRCS</h2>
+<p>For journal-related enquiries and communication.</p>
+</div>
+<div class="contact-card">
+<p><strong>Journal:</strong> Universal Journal of Rehabilitation and Clinical Sciences</p>
+<p><strong>Abbreviation:</strong> UJRCS</p>
+<p><strong>Founder &amp; Publisher:</strong> Nantha Kumar, BPT</p>
+<p><strong>Publishing initiative:</strong> Universal Publications</p>
+<p><strong>Website:</strong> <a href="https://ujrcs.github.io/" style="color:#174c91">https://ujrcs.github.io/</a></p>
+<div style="margin-top:15px">
+<a class="card-link" href="contact.html">CONTACT THE JOURNAL →</a>
+</div>
+</div>
+</div>
 </section>
-
 </main>
 
 <footer>
- <div class="footer-grid">
-
-  <div>
-   <h3>UJRCS</h3>
-   <p>
-    Universal Journal of Rehabilitation and Clinical Sciences (UJRCS)
-    is an independent academic journal project focused on research,
-    rehabilitation and clinical sciences.
-   </p>
-  </div>
-
-  <div>
-   <h3>Journal Information</h3>
-   <a href="about.html">About the Journal</a>
-   <a href="aims-and-scope.html">Aims &amp; Scope</a>
-   <a href="editorial-board.html">Editorial Board</a>
-   <a href="journal-information.html">Journal Information</a>
-   <a href="current-issue.html">Current Issue</a>
-   <a href="archives.html">Archives</a>
-  </div>
-
-  <div>
-   <h3>For Authors</h3>
-   <a href="author-guidelines.html">Author Guidelines</a>
-   <a href="author-resources.html">Author Resources</a>
-   <a href="submit-manuscript.html">Submit Manuscript</a>
-   <a href="manuscript-submission-process.html">Submission Process</a>
-   <a href="publication-charges.html">Publication Charges</a>
-  </div>
-
-  <div>
-   <h3>Other Information</h3>
-   <a href="publication-ethics.html">Publication Ethics</a>
-   <a href="copyright-and-licensing.html">Copyright &amp; Licensing</a>
-   <a href="reviewer-information.html">Reviewer Information</a>
-   <a href="privacy-policy.html">Privacy Policy</a>
-   <a href="contact.html">Contact</a>
-  </div>
-
- </div>
-
- <div class="footer-bottom">
-  <p>© 2026 Universal Journal of Rehabilitation and Clinical Sciences (UJRCS). All rights reserved.</p>
-  <p>India | Independent Academic Journal Project</p>
- </div>
+<div class="footer-grid">
+<div>
+<h3>UJRCS</h3>
+<p>Universal Journal of Rehabilitation and Clinical Sciences (UJRCS) is an independent academic journal project focused on research, rehabilitation and clinical sciences.</p>
+</div>
+<div>
+<h3>Journal Information</h3>
+<a href="about.html">About the Journal</a>
+<a href="aims-and-scope.html">Aims &amp; Scope</a>
+<a href="editorial-board.html">Editorial Board</a>
+<a href="journal-information.html">Journal Information</a>
+<a href="current-issue.html">Current Issue</a>
+<a href="archives.html">Archives</a>
+</div>
+<div>
+<h3>For Authors</h3>
+<a href="author-guidelines.html">Author Guidelines</a>
+<a href="author-resources.html">Author Resources</a>
+<a href="submit-manuscript.html">Submit Manuscript</a>
+<a href="manuscript-submission-process.html">Submission Process</a>
+<a href="publication-charges.html">Publication Charges</a>
+</div>
+<div>
+<h3>Other Information</h3>
+<a href="publication-ethics.html">Publication Ethics</a>
+<a href="copyright-and-licensing.html">Copyright &amp; Licensing</a>
+<a href="reviewer-information.html">Reviewer Information</a>
+<a href="privacy-policy.html">Privacy Policy</a>
+<a href="contact.html">Contact</a>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2026 Universal Journal of Rehabilitation and Clinical Sciences (UJRCS). All rights reserved.</p>
+<p>India | Independent Academic Journal Project</p>
+</div>
 </footer>
-
 </body>
 </html>
